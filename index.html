@@ -248,6 +248,13 @@ header.top.dark .btn.solid{background:#f5f5f3;color:#0b0b0b;border-color:#f5f5f3
 .ab-steps span::before{content:"";display:block;width:22px;height:22px;margin:0 auto 6px;border-radius:50%;border:2px solid var(--bd);background:#fff;transition:background .3s}
 .duo .st1::before,.duo[data-o=prep] .st2::before,.duo[data-o=ready] .st2::before,.duo[data-o=ready] .st3::before{background:#04A760;border-color:#04A760}
 .ab-item{margin:0 16px;background:#fff;border-radius:16px;padding:14px;display:flex;justify-content:space-between}
+.p-done{background:#04A760}
+.duo[data-o=done] .p-done{display:inline-block;animation:popA .35s both}
+.duo[data-o=done] .ab-hero{--pc:#04A760;background:#E9F8F0}
+.ab-thx{display:none;margin:4px 0 0;font-weight:700;color:#04A760}
+.duo[data-o=done] .ab-thx{display:block}
+.duo[data-o=done] .st2::before,.duo[data-o=done] .st3::before,.duo[data-o=done] .st4::before{background:#04A760;border-color:#04A760}
+.duo[data-o=done] .st4{color:#04A760;font-weight:700}
 .tab{position:absolute;left:20px;top:150px;width:720px;height:540px;border:14px solid #111;border-radius:36px;background:var(--cr);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
 .tab-bar{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:#fff;border-bottom:1px solid var(--bd);font-weight:800;font-size:17px}
 .tab-bar small{font-weight:600;color:#04A760;font-size:13px}
@@ -427,7 +434,7 @@ footer{border-top:1px solid var(--line)}
                     <div class="col col-prep"><div class="col-h">قيد التحضير</div><p class="empty">ما فيه طلبات هنا</p>
                       <div class="oc k-prep"><div class="oc-h"><b>#128</b><small>قبل دقيقة</small></div><p>آيس سبانش لاتيه × 1</p><span data-go="act-prep">جاهز</span></div></div>
                     <div class="col col-ready"><div class="col-h">جاهز للاستلام</div><p class="empty">ما فيه طلبات هنا</p>
-                      <div class="oc k-ready"><div class="oc-h"><b>#128</b><small>قبل ٣ دقائق</small></div><p>آيس سبانش لاتيه × 1</p><span>تم التسليم</span></div></div>
+                      <div class="oc k-ready"><div class="oc-h"><b>#128</b><small>قبل ٣ دقائق</small></div><p>آيس سبانش لاتيه × 1</p><span data-go="act-ready">تم التسليم</span></div></div>
                   </div>
                 </div>
                 <div class="ab">
@@ -480,10 +487,10 @@ footer{border-top:1px solid var(--line)}
                     <div class="ab-bar">طلبي</div>
                     <div class="ab-hero">
                       <small>رقم الطلب</small><b>#128</b>
-                      <span class="ab-pill p-new">وصل طلبك للفرع</span><span class="ab-pill p-prep">طلبك قيد التحضير</span><span class="ab-pill p-ready">طلبك جاهز للاستلام</span>
-                      <p class="ab-rh">توجّه للكاشير وقل رقم طلبك</p>
+                      <span class="ab-pill p-new">وصل طلبك للفرع</span><span class="ab-pill p-prep">طلبك قيد التحضير</span><span class="ab-pill p-ready">طلبك جاهز للاستلام</span><span class="ab-pill p-done">تم الاستلام ✓</span>
+                      <p class="ab-rh">توجّه للكاشير واستلم طلبك</p><p class="ab-thx">بالعافية، ونشوفك المرة الجاية</p>
                     </div>
-                    <div class="ab-steps"><span class="st1">جديد</span><span class="st2">قيد التحضير</span><span class="st3">جاهز</span><span class="st4">تم التسليم</span></div>
+                    <div class="ab-steps"><span class="st1">جديد</span><span class="st2">قيد التحضير</span><span class="st3">جاهز</span><span class="st4">تم الاستلام</span></div>
                     <div class="ab-item"><span>آيس سبانش لاتيه × 1</span><b>15 ر.س</b></div>
                   </div>
                 </div>
@@ -780,8 +787,9 @@ footer{border-top:1px solid var(--line)}
       [12600, (a) => { a.set('s', '3'); a.set('b', 'new'); }],
       [13600, (a) => a.go('act-new')], [14500, (a) => { a.tap(); a.set('b', 'prep'); a.set('o', 'prep'); }],
       [15900, (a) => a.go('act-prep')], [16800, (a) => { a.tap(); a.set('b', 'ready'); a.set('o', 'ready'); }],
-      [17400, (a) => a.hide()],
-    ], 21000);
+      [18300, (a) => a.go('act-ready')], [19100, (a) => { a.tap(); a.set('b', 'done'); a.set('o', 'done'); }],
+      [19700, (a) => a.hide()],
+    ], 23000);
   }
 
   let ticking = false;
