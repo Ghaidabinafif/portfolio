@@ -370,9 +370,20 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
 .fcols>div{padding:22px}
 .prog i{border-color:var(--ink)}.prog i.on{background:var(--ink)}
 @media (max-width:900px){.step,.step+.step{border:1px solid rgba(255,255,255,.15);padding:22px}}
+/* موج ضوء أبيض ناعم يتحرك ورا الباترن */
+.aura{position:fixed;inset:0;z-index:-2;overflow:hidden;pointer-events:none}
+.aura i{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.13),rgba(255,255,255,.05) 55%,transparent 100%);will-change:transform}
+.aura i:nth-child(1){width:75vmax;height:34vmax;left:-20vmax;top:-8vmax;animation:aw1 30s ease-in-out infinite alternate}
+.aura i:nth-child(2){width:85vmax;height:26vmax;right:-25vmax;top:35vh;animation:aw2 36s ease-in-out infinite alternate;opacity:.85}
+.aura i:nth-child(3){width:65vmax;height:30vmax;left:5vw;bottom:-14vmax;animation:aw3 42s ease-in-out infinite alternate;opacity:.75}
+@keyframes aw1{0%{transform:translate(0,0) rotate(-10deg)}50%{transform:translate(30vw,16vh) rotate(8deg) scale(1.15)}100%{transform:translate(58vw,2vh) rotate(-6deg) scale(.95)}}
+@keyframes aw2{0%{transform:translate(0,0) rotate(14deg)}50%{transform:translate(-32vw,-14vh) rotate(-8deg) scale(1.12)}100%{transform:translate(-60vw,12vh) rotate(10deg)}}
+@keyframes aw3{0%{transform:translate(0,0) rotate(-16deg)}50%{transform:translate(28vw,-22vh) rotate(6deg) scale(1.2)}100%{transform:translate(-12vw,-10vh) rotate(-12deg)}}
+@media (prefers-reduced-motion:reduce){.aura i{animation:none}}
 </style>
 </head>
 <body>
+<div class="aura" aria-hidden="true"><i></i><i></i><i></i></div>
 
 <header class="top dark" id="hdr">
   <div class="wrap">
