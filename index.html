@@ -403,6 +403,15 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
 .lb-nav{position:absolute;top:50%;transform:translateY(-50%)}
 .lb-prev{right:max(2vw,10px)}.lb-next{left:max(2vw,10px)}
 @media (max-width:760px){.bento{grid-template-columns:minmax(0,1fr);grid-auto-rows:300px}.dw.tall,.dw.wide,.dw.big{grid-column:auto;grid-row:auto}.lb-nav{display:none}}
+/* أعمال التصميم: الصورة تبان كاملة والنص تحتها */
+.bento{display:block;columns:3 280px;column-gap:16px}
+.dw,.dw.tall,.dw.wide,.dw.big{display:block;width:100%;break-inside:avoid;margin:0 0 16px;padding:10px;grid-row:auto;grid-column:auto;background:linear-gradient(180deg,rgba(255,255,255,.085),rgba(255,255,255,.03));-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.dw img{position:static;display:block;width:100%;height:auto;object-fit:contain;border-radius:16px}
+.dw:hover img,.dw:focus-visible img{transform:scale(1.015)}
+.dw::after{display:none}
+.dw-info{position:static;padding:14px 8px 6px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.dw-info b{font-size:19px;order:-1;flex-basis:100%}
+@media (max-width:760px){.bento{columns:1}}
 </style>
 </head>
 <body>
@@ -660,7 +669,7 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
         <button class="dw tall" type="button" data-t="تحديات دال" data-imgs="d-dal-1.jpg,d-dal-2.jpg,d-dal-3.jpg,d-dal-4.jpg,d-dal-5.jpg,d-dal-6.jpg,d-dal-7.jpg"><img src="d-dal-1.jpg" alt="تصميم تحدي تصنيف الأشمغة" loading="lazy"><span class="dw-info"><em>حملات سوشال ميديا</em><b>تحديات دال</b><small>٧ تصاميم · عرض ←</small></span></button>
         <button class="dw wide" type="button" data-t="مجلس البيانات" data-imgs="d-majlis-1.jpg,d-majlis-2.jpg,d-majlis-3.jpg,d-majlis-4.jpg"><img src="d-majlis-4.jpg" alt="تصميم مجلس البيانات على شاشة الفعالية" loading="lazy"><span class="dw-info"><em>سوشال ميديا وفعالية</em><b>مجلس البيانات</b><small>٤ تصاميم · عرض ←</small></span></button>
         <button class="dw" type="button" data-t="سلّم تك" data-imgs="d-sallam-1.jpg,d-sallam-2.jpg"><img src="d-sallam-1.jpg" alt="تصميم إطلاق سلّم تك" loading="lazy"><span class="dw-info"><em>إطلاق منتج</em><b>سلّم تك</b><small>تصميمان · عرض ←</small></span></button>
-        <button class="dw" type="button" data-t="شعارات" data-imgs="d-logos-1.jpg,d-logos-2.jpg,d-logos-3.jpg"><img src="d-logos-cover.jpg" alt="مجموعة شعارات" loading="lazy"><span class="dw-info"><em>شعارات</em><b>برافيرا، ترميم، Pawn &amp; Pixel</b><small>٣ شعارات · عرض ←</small></span></button>
+        <button class="dw" type="button" data-t="شعارات" data-imgs="d-logos-1.jpg,d-logos-2.jpg,d-logos-3.jpg"><img src="d-logos-cover.jpg" alt="مجموعة شعارات" loading="lazy"><span class="dw-info"><em>برافيرا · ترميم · Pawn &amp; Pixel</em><b>شعارات</b><small>٣ شعارات · عرض ←</small></span></button>
         <button class="dw tall" type="button" data-t="فعاليات On-ground" data-imgs="d-ground-1.jpg,d-ground-2.jpg,d-ground-3.jpg,d-ground-4.jpg,d-ground-5.jpg,d-ground-6.jpg,d-ground-7.jpg,d-ground-8.jpg,d-ground-9.jpg"><img src="d-ground-1.jpg" alt="خلفية فعالية مطبوعة" loading="lazy"><span class="dw-info"><em>On-ground</em><b>تصاميم الفعاليات</b><small>٩ صور · عرض ←</small></span></button>
         <button class="dw big" type="button" data-t="هويات بصرية" data-imgs="d-brand-1.jpg,d-brand-2.jpg"><img src="d-brand-1.jpg" alt="هوية Seeder البصرية" loading="lazy"><span class="dw-info"><em>هويات بصرية</em><b>Seeder و Art Zone</b><small>هويتان · عرض ←</small></span></button>
       </div>
