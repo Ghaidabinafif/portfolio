@@ -380,6 +380,29 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
 @keyframes aw2{0%{transform:translate(0,0) rotate(14deg)}50%{transform:translate(-32vw,-14vh) rotate(-8deg) scale(1.12)}100%{transform:translate(-60vw,12vh) rotate(10deg)}}
 @keyframes aw3{0%{transform:translate(0,0) rotate(-16deg)}50%{transform:translate(28vw,-22vh) rotate(6deg) scale(1.2)}100%{transform:translate(-12vw,-10vh) rotate(-12deg)}}
 @media (prefers-reduced-motion:reduce){.aura i{animation:none}}
+/* أعمال التصميم: شبكة بينتو زجاجية + معرض */
+.bento{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:clamp(200px,19vw,260px);gap:16px}
+.dw.tall{grid-row:span 2}.dw.wide{grid-column:span 2}.dw.big{grid-column:span 2;grid-row:span 2}
+.dw{position:relative;overflow:hidden;border-radius:24px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.05);padding:0;margin:0;cursor:pointer;text-align:start;color:#f5f5f3;font:inherit;box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 24px 48px -28px rgba(0,0,0,.8)}
+.dw img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.dw:hover img,.dw:focus-visible img{transform:scale(1.05)}
+.dw::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(0,0,0,.82));pointer-events:none}
+.dw-info{position:absolute;inset:auto 0 0 0;z-index:1;padding:18px 20px;display:grid;gap:4px}
+.dw-info em{justify-self:start;font-style:normal;font-size:12px;padding:3px 10px;border-radius:99px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.dw-info b{font-size:21px;font-weight:600;line-height:1.3}
+.dw-info small{font-size:13px;color:#d2d2cf}
+.lb{position:fixed;inset:0;z-index:60;background:rgba(5,5,5,.84);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);display:flex;flex-direction:column}
+.lb[hidden]{display:none}
+.lb-top{display:flex;justify-content:space-between;align-items:center;padding:16px max(4vw,16px)}
+.lb-top b{font-size:20px;font-weight:600;margin-inline-end:12px}.lb-top small{color:#bdbdba;font-size:14px}
+.lb-x,.lb-nav{width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#f5f5f3;font-size:18px;cursor:pointer;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.lb-track{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.lb-track::-webkit-scrollbar{display:none}
+.lb-slide{flex:0 0 100%;min-width:0;scroll-snap-align:center;display:grid;place-items:center;padding:0 max(6vw,16px) 24px}
+.lb-slide img{max-width:100%;max-height:calc(100vh - 120px);object-fit:contain;border-radius:16px;box-shadow:0 30px 80px -30px rgba(0,0,0,.9)}
+.lb-nav{position:absolute;top:50%;transform:translateY(-50%)}
+.lb-prev{right:max(2vw,10px)}.lb-next{left:max(2vw,10px)}
+@media (max-width:760px){.bento{grid-template-columns:minmax(0,1fr);grid-auto-rows:300px}.dw.tall,.dw.wide,.dw.big{grid-column:auto;grid-row:auto}.lb-nav{display:none}}
 </style>
 </head>
 <body>
@@ -390,7 +413,7 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
     <a class="brand" href="#top" aria-label="الرئيسية"><img class="logo" src="logo.png" alt="شعار غيداء"><span>غيداء بن عفيف</span></a>
     <nav class="nav" aria-label="القائمة">
       <a class="hide" href="#work">الأعمال</a>
-      <a class="hide" href="#process">طريقة العمل</a>
+      <a class="hide" href="#design">التصميم</a>
       <a href="#about">نبذة</a>
       <a class="btn solid sm" href="#contact">تواصل</a>
     </nav>
@@ -630,17 +653,26 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
     </div>
   </section>
 
-  <section id="process" class="band">
+  <section id="design" class="band">
     <div class="wrap">
-      <div class="head"><h2>طريقة العمـــل</h2><p class="muted">نفس الخطوات في كل مشروع، من أول سؤال إلى وصول المنتج لمستخدميه.</p></div>
-      <div class="steps">
-        <div class="step"><span class="num">٠١</span><h3>أفهم المشكلة</h3><p class="muted">أسمع وأسأل وأقرأ البيانات قبل أي تصميم.</p></div>
-        <div class="step"><span class="num">٠٢</span><h3>أصمّم التجربة</h3><p class="muted">هوية وواجهات واضحة، تُفهم من أول نظرة.</p></div>
-        <div class="step"><span class="num">٠٣</span><h3>أبرمج الحل</h3><p class="muted">كود مرتّب يشتغل على الجوال والكمبيوتر.</p></div>
-        <div class="step"><span class="num">٠٤</span><h3>أوصله للناس</h3><p class="muted">رسالة ومحتوى يعرّفان الناس بالمنتج.</p></div>
+      <div class="head"><h2>أعمـــال التصميم</h2><p class="muted">حملات سوشال ميديا، وتصاميم فعاليات على أرض الواقع، وشعارات وهويات بصرية.</p></div>
+      <div class="bento">
+        <button class="dw tall" type="button" data-t="تحديات دال" data-imgs="d-dal-1.jpg,d-dal-2.jpg,d-dal-3.jpg,d-dal-4.jpg,d-dal-5.jpg,d-dal-6.jpg,d-dal-7.jpg"><img src="d-dal-1.jpg" alt="تصميم تحدي تصنيف الأشمغة" loading="lazy"><span class="dw-info"><em>حملات سوشال ميديا</em><b>تحديات دال</b><small>٧ تصاميم · عرض ←</small></span></button>
+        <button class="dw wide" type="button" data-t="مجلس البيانات" data-imgs="d-majlis-1.jpg,d-majlis-2.jpg,d-majlis-3.jpg,d-majlis-4.jpg"><img src="d-majlis-4.jpg" alt="تصميم مجلس البيانات على شاشة الفعالية" loading="lazy"><span class="dw-info"><em>سوشال ميديا وفعالية</em><b>مجلس البيانات</b><small>٤ تصاميم · عرض ←</small></span></button>
+        <button class="dw" type="button" data-t="سلّم تك" data-imgs="d-sallam-1.jpg,d-sallam-2.jpg"><img src="d-sallam-1.jpg" alt="تصميم إطلاق سلّم تك" loading="lazy"><span class="dw-info"><em>إطلاق منتج</em><b>سلّم تك</b><small>تصميمان · عرض ←</small></span></button>
+        <button class="dw" type="button" data-t="شعارات" data-imgs="d-logos-1.jpg,d-logos-2.jpg,d-logos-3.jpg"><img src="d-logos-cover.jpg" alt="مجموعة شعارات" loading="lazy"><span class="dw-info"><em>شعارات</em><b>برافيرا، ترميم، Pawn &amp; Pixel</b><small>٣ شعارات · عرض ←</small></span></button>
+        <button class="dw tall" type="button" data-t="فعاليات On-ground" data-imgs="d-ground-1.jpg,d-ground-2.jpg,d-ground-3.jpg,d-ground-4.jpg,d-ground-5.jpg,d-ground-6.jpg,d-ground-7.jpg,d-ground-8.jpg,d-ground-9.jpg"><img src="d-ground-1.jpg" alt="خلفية فعالية مطبوعة" loading="lazy"><span class="dw-info"><em>On-ground</em><b>تصاميم الفعاليات</b><small>٩ صور · عرض ←</small></span></button>
+        <button class="dw big" type="button" data-t="هويات بصرية" data-imgs="d-brand-1.jpg,d-brand-2.jpg"><img src="d-brand-1.jpg" alt="هوية Seeder البصرية" loading="lazy"><span class="dw-info"><em>هويات بصرية</em><b>Seeder و Art Zone</b><small>هويتان · عرض ←</small></span></button>
       </div>
     </div>
   </section>
+
+  <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="معرض التصاميم" hidden>
+    <div class="lb-top"><div><b id="lbT"></b><small id="lbC"></small></div><button class="lb-x" type="button" aria-label="إغلاق">✕</button></div>
+    <div class="lb-track" id="lbTrack"></div>
+    <button class="lb-nav lb-prev" type="button" aria-label="السابق">→</button>
+    <button class="lb-nav lb-next" type="button" aria-label="التالي">←</button>
+  </div>
 
   <section id="about" class="band" style="background:var(--panel)">
     <div class="wrap">
@@ -686,7 +718,7 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
   <div class="wrap">
     <div class="fcols">
       <div class="fbrand"><img class="logo" src="logo.png" alt="شعار غيداء"><p style="font-weight:600">غيداء بن عفيف</p><p class="muted small">مطوّرة ومصمّمة، أجمع البرمجة والتصميم والتسويق في شغل واحد.</p></div>
-      <div><h4>الصفحات</h4><ul><li><a href="#top">الرئيسية</a></li><li><a href="#work">الأعمال</a></li><li><a href="#about">نبذة</a></li></ul></div>
+      <div><h4>الصفحات</h4><ul><li><a href="#top">الرئيسية</a></li><li><a href="#work">الأعمال</a></li><li><a href="#design">التصميم</a></li><li><a href="#about">نبذة</a></li></ul></div>
       <div><h4>التواصل</h4><ul><li><a href="#contact">راسلني</a></li><li><a href="https://github.com/Ghaidabinafif">GitHub</a></li></ul></div>
       <div><h4>الموقع</h4><p>السعودية</p></div>
     </div>
@@ -838,6 +870,40 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
   addEventListener('scroll', onScroll, { passive: true });
   addEventListener('resize', () => { layout(); frame(); });
   layout(); frame();
+
+  // معرض أعمال التصميم
+  const lb = document.getElementById('lb');
+  if (lb) {
+    const track = document.getElementById('lbTrack');
+    const lbT = document.getElementById('lbT'), lbC = document.getElementById('lbC');
+    const ar = (n) => String(n).replace(/\d/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d]);
+    let slides = [], opener = null;
+    const idx = () => Math.round(Math.abs(track.scrollLeft) / Math.max(1, track.clientWidth));
+    const count = () => { lbC.textContent = ar(idx() + 1) + ' / ' + ar(slides.length); };
+    const go = (i) => { const s = slides[Math.max(0, Math.min(slides.length - 1, i))]; if (s) s.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' }); };
+    const close = () => { lb.hidden = true; document.documentElement.style.overflow = ''; if (opener) opener.focus(); };
+    document.querySelectorAll('.dw').forEach((b) => b.addEventListener('click', () => {
+      opener = b;
+      const imgs = b.dataset.imgs.split(',');
+      track.innerHTML = imgs.map((src) => '<div class="lb-slide"><img src="' + src + '" alt=""></div>').join('');
+      slides = [...track.children];
+      lbT.textContent = b.dataset.t;
+      lb.hidden = false; document.documentElement.style.overflow = 'hidden';
+      track.scrollLeft = 0; count();
+      lb.querySelector('.lb-x').focus();
+    }));
+    track.addEventListener('scroll', () => requestAnimationFrame(count), { passive: true });
+    lb.querySelector('.lb-x').addEventListener('click', close);
+    lb.querySelector('.lb-next').addEventListener('click', () => go(idx() + 1));
+    lb.querySelector('.lb-prev').addEventListener('click', () => go(idx() - 1));
+    lb.addEventListener('click', (e) => { if (e.target.classList.contains('lb-slide')) close(); });
+    document.addEventListener('keydown', (e) => {
+      if (lb.hidden) return;
+      if (e.key === 'Escape') close();
+      if (e.key === 'ArrowLeft') go(idx() + 1);
+      if (e.key === 'ArrowRight') go(idx() - 1);
+    });
+  }
 
   // نموذج التواصل
   const f = document.getElementById('f');
