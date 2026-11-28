@@ -60,6 +60,7 @@ header.top.dark .btn.solid{background:#f5f5f3;color:#0b0b0b;border-color:#f5f5f3
 .night::after{content:"";position:absolute;inset:auto 0 0;height:160px;z-index:-1;background:linear-gradient(180deg,transparent,rgba(255,255,255,.05))}
 .hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(48px,8vw,120px) clamp(56px,8vw,120px)}
 .hero h1{font-size:clamp(46px,7.6vw,96px);line-height:1.08}
+.hero h1.one{white-space:nowrap;font-size:clamp(38px,6.4vw,84px)}
 .hero .soft{color:#a8a8a5}
 .divider{display:flex;align-items:center;gap:14px;margin:26px 0 18px;max-width:240px}
 .divider span{flex:1;height:1px;background:rgba(255,255,255,.28)}
@@ -106,13 +107,6 @@ header.top.dark .btn.solid{background:#f5f5f3;color:#0b0b0b;border-color:#f5f5f3
 .prog i.on{background:var(--ink)}
 
 /* نماذج المشاريع (بوحدات الحاوية عشان تتناسب مع أي حجم) */
-/* تسجيل قرشين */
-.stage.qirshein-stage{display:block;background:#d9ebdd}
-.qirshein-stage video{display:block;width:100%;height:100%;object-fit:contain}
-.qirshein-links{display:flex;align-items:center;gap:12px}
-.qirshein-toggle{display:grid;place-items:center;width:30px;height:30px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--panel);color:var(--ink);cursor:pointer}
-.qirshein-toggle[hidden],.qirshein-toggle[data-playing="true"] .qirshein-play,.qirshein-toggle[data-playing="false"] .qirshein-pause{display:none}
-.qirshein-toggle:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .poster{width:26cqw;aspect-ratio:1/1.414;background:var(--ink);color:var(--bg);padding:2.2cqw;display:flex;flex-direction:column;box-shadow:0 3cqw 5cqw -3cqw rgba(0,0,0,.45)}
 .mono{position:relative;flex:1;display:grid;place-items:center;font-size:6.6cqw;font-weight:700;letter-spacing:.06em}
 .mono::before{content:"";position:absolute;inset:4%;background:repeating-conic-gradient(from 0deg,var(--bg) 0 1.6deg,transparent 1.6deg 12deg);-webkit-mask:radial-gradient(circle,transparent 34%,#000 35%,#000 62%,transparent 63%);mask:radial-gradient(circle,transparent 34%,#000 35%,#000 62%,transparent 63%);opacity:.85}
@@ -289,6 +283,184 @@ header.top.dark .btn.solid{background:#f5f5f3;color:#0b0b0b;border-color:#f5f5f3
 .ab-photo{flex:none;width:58px;height:58px;border-radius:14px;object-fit:cover}
 .ab-tabs span{display:grid;justify-items:center;gap:2px}
 .ab-tabs svg{width:24px;height:24px}
+/* قرشين: تابلت البقالة + جوال العميل (نفس مقاسات أرينا) */
+.qd{--g:#0F7A4F;--gd:#0B5E3C;--sf:#EAF4EE;--bg:#F7F6F2;--bd:#E6E4DC;--mu:#6B6B66;--or:#F47230;--in:#2F5D8C;--wa:#B86E00;color:#1D1D1B}
+.qd .q-ph{position:absolute;right:20px;top:20px;width:390px;height:800px;border:10px solid #111;border-radius:52px;background:var(--bg);overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+.qd .q-tab{position:absolute;left:20px;top:150px;width:720px;height:540px;border:14px solid #111;border-radius:36px;background:var(--bg);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+.q-scr{position:absolute;inset:0;display:flex;flex-direction:column;opacity:0;transition:opacity .4s;background:var(--bg)}
+.qd[data-s="0"] .q-s0,.qd[data-s="1"] .q-s1,.qd[data-s="2"] .q-s2{opacity:1}
+.q-bar{display:flex;align-items:center;justify-content:center;position:relative;font-weight:800;font-size:17px;padding:46px 16px 14px;background:#fff;border-bottom:1px solid var(--bd)}
+.q-bar i{position:absolute;left:20px;bottom:14px;font-style:normal;font-size:20px}
+.q-hi{padding:26px 20px 6px}.q-hi b{display:block;font-size:26px;font-weight:800}.q-hi small{color:var(--mu);font-size:14px}
+.q-card{margin:12px 16px 0;background:#fff;border:1px solid var(--bd);border-radius:20px;padding:16px}
+.q-st{display:flex;align-items:center;gap:12px}
+.q-st img{width:46px;height:46px;border-radius:12px}
+.q-st div{flex:1;display:grid}.q-st b{font-size:17px;font-weight:800}.q-st small{color:var(--mu);font-size:13px}
+.q-open{background:var(--sf);color:var(--g);border-radius:99px;padding:3px 10px;font-size:12px;font-weight:700}
+.q-bdg{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.q-bdg span{background:var(--sf);color:var(--g);border-radius:99px;padding:4px 10px;font-size:12px;font-weight:700}
+.q-note{color:var(--g);font-size:13px;line-height:1.7;margin:10px 0 0}
+.q-h{font-weight:800;font-size:15px;margin:0 0 10px}
+.q-in{display:flex;gap:8px}
+.q-field{flex:1;height:46px;border:1.5px solid var(--bd);border-radius:12px;display:flex;align-items:center;padding:0 12px;color:var(--mu);font-size:15px;overflow:hidden;white-space:nowrap}
+.q-ty{display:none;color:#1D1D1B;overflow:hidden;white-space:nowrap;width:0}
+.qd[data-t="1"] .q-ty1,.qd[data-t="2"] .q-ty2{display:inline-block;animation:qtype 1s steps(9) .1s forwards}
+.qd[data-t="1"] .q-ph1,.qd[data-t="2"] .q-ph1{display:none}
+@keyframes qtype{to{width:110px}}
+.q-add{background:var(--g);color:#fff;border-radius:12px;padding:0 16px;display:grid;place-items:center;font-weight:800}
+.q-two{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.q-two span{border:1.5px solid var(--g);color:var(--g);border-radius:12px;text-align:center;padding:9px;font-size:13px;font-weight:700}
+.q-items{margin:12px 16px 0;display:grid;gap:8px}
+.q-it{display:none;align-items:center;gap:10px;background:#fff;border:1px solid var(--bd);border-radius:16px;padding:10px 12px;font-weight:700}
+.q-it i{width:34px;height:34px;border-radius:10px;background:var(--sf);display:grid;place-items:center;color:var(--g);font-style:normal}
+.q-it small{margin-inline-start:auto;color:var(--mu);font-weight:500;font-size:12px}
+.qd[data-i="1"] .q-it1,.qd[data-i="2"] .q-it1,.qd[data-i="2"] .q-it2{display:flex;animation:popA .3s both}
+.q-send{margin:auto 16px 30px;background:var(--g);color:#fff;text-align:center;border-radius:14px;padding:15px;font-weight:800;font-size:16px;opacity:.35;transition:opacity .3s}
+.qd[data-i="2"] .q-send{opacity:1}
+.q-stat{margin:16px 16px 0;background:#fff;border:2px solid var(--c,var(--in));border-radius:20px;padding:16px 18px;transition:border-color .4s}
+.q-lab{display:none;font-weight:800;font-size:16px;color:var(--c,var(--in));margin-bottom:12px}
+.qd[data-o=pricing] .q-l1,.qd[data-o=approve] .q-l2,.qd[data-o=prep] .q-l3,.qd[data-o=ready] .q-l4,.qd[data-o=done] .q-l5{display:block;animation:popA .35s both}
+.qd[data-o=approve] .q-stat{--c:var(--or)}.qd[data-o=prep] .q-stat{--c:var(--wa)}.qd[data-o=ready] .q-stat,.qd[data-o=done] .q-stat{--c:var(--g)}
+.q-steps{display:grid;gap:12px}
+.q-steps span{display:flex;align-items:center;gap:10px;color:var(--mu);font-size:14px}
+.q-steps span::before{content:"";width:16px;height:16px;border-radius:50%;border:2px solid var(--bd);background:#fff;transition:background .3s,border-color .3s}
+.qd[data-o=pricing] .q-k1,.qd[data-o=approve] .q-k2,.qd[data-o=prep] .q-k3,.qd[data-o=ready] .q-k4,.qd[data-o=done] .q-k5{color:#1D1D1B;font-weight:800}
+.qd[data-o=pricing] .q-k1::before{background:var(--in);border-color:var(--in)}
+.qd[data-o=approve] .q-k2::before{background:var(--or);border-color:var(--or)}
+.qd[data-o=prep] .q-k3::before{background:var(--wa);border-color:var(--wa)}
+.qd:is([data-o=approve],[data-o=prep],[data-o=ready],[data-o=done]) .q-k1::before,.qd:is([data-o=prep],[data-o=ready],[data-o=done]) .q-k2::before,.qd:is([data-o=ready],[data-o=done]) .q-k3::before,.qd:is([data-o=ready],[data-o=done]) .q-k4::before,.qd[data-o=done] .q-k5::before{background:var(--g);border-color:var(--g)}
+.q-inv{display:none;margin:12px 16px 0;background:#FFF4EC;border:1.5px solid var(--or);border-radius:20px;padding:16px}
+.qd[data-o=approve] .q-inv{display:block;animation:popA .35s both}
+.q-inv b{display:block;font-size:16px}.q-inv small{display:block;color:var(--mu);font-size:13px;margin:4px 0 12px}
+.q-inv div{display:flex;gap:8px}
+.q-inv span{flex:1;text-align:center;border-radius:12px;padding:11px;font-weight:800;font-size:14px;border:1.5px solid var(--g);color:var(--g)}
+.q-inv span.ok{background:var(--g);color:#fff}
+.q-det{margin:12px 16px 0;background:#fff;border:1px solid var(--bd);border-radius:20px;padding:14px 16px;display:grid;gap:8px;font-size:14px}
+.q-det p{margin:0;display:flex;justify-content:space-between}.q-det p small{color:var(--mu)}
+.q-tabs{margin-top:auto;display:flex;justify-content:space-around;background:#fff;border-top:1px solid var(--bd);padding:12px 4px 26px;font-size:12px;color:var(--mu)}
+.q-tabs .on{color:var(--g);font-weight:800}
+/* تابلت البقالة */
+.q-tbar{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:#fff;border-bottom:1px solid var(--bd);font-weight:800;font-size:17px}
+.q-tbar small{font-weight:700;color:var(--g);font-size:13px}
+.q-bell{display:inline-block;margin-inline-start:8px;color:var(--g)}
+.qd[data-b=new] .q-bell{animation:ring .5s 3}
+.q-board,.q-price{position:absolute;inset:57px 0 0;transition:opacity .35s}
+.q-price{opacity:0;pointer-events:none;overflow:hidden}
+.qd[data-v=price] .q-price{opacity:1}.qd[data-v=price] .q-board{opacity:0}
+.q-cols{height:100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:14px}
+.q-col{background:rgba(255,255,255,.6);border:1px solid var(--bd);border-radius:16px;padding:10px;display:flex;flex-direction:column;gap:10px;transition:border-color .3s}
+.q-col-h{font-weight:800;font-size:13px}
+.q-empty{margin:auto;color:var(--mu);font-size:12px;text-align:center}
+.q-oc{display:none;background:#fff;border:1.5px solid var(--c);border-radius:14px;padding:10px;gap:6px}
+.q-oc .q-oh{display:flex;justify-content:space-between;align-items:baseline}
+.q-oc .q-oh b{font-size:16px}.q-oc .q-oh small{color:var(--mu);font-size:11px}
+.q-oc p{margin:0;font-size:12px;color:var(--mu)}
+.q-oc em{font-style:normal;font-weight:800;font-size:13px}
+.q-oc span{display:block;text-align:center;border-radius:10px;padding:8px;color:#fff;font-weight:800;font-size:13px;background:var(--g)}
+.q-o1{--c:var(--in)}.q-o2{--c:var(--or)}.q-o3{--c:var(--wa)}.q-o4{--c:var(--g)}
+.qd[data-b=new] .q-o1,.qd[data-b=wait] .q-o2,.qd[data-b=prep] .q-o3,.qd[data-b=ready] .q-o4{display:grid;animation:popA .35s both}
+.qd[data-b=new] .q-c1 .q-empty,.qd[data-b=wait] .q-c2 .q-empty,.qd[data-b=prep] .q-c3 .q-empty,.qd[data-b=ready] .q-c4 .q-empty{display:none}
+.qd[data-b=new] .q-c1,.qd[data-b=wait] .q-c2,.qd[data-b=prep] .q-c3,.qd[data-b=ready] .q-c4{border-color:#1D1D1B}
+.q-done{display:none;position:absolute;left:50%;bottom:22px;transform:translateX(-50%);background:#1D1D1B;color:#fff;border-radius:99px;padding:10px 20px;font-weight:700;font-size:14px;white-space:nowrap}
+.qd[data-b=done] .q-done{display:block;animation:popA .35s both}
+.q-pwrap{display:grid;grid-template-columns:1.25fr 1fr;gap:14px;padding:14px;height:100%}
+.q-pc{background:#fff;border:1px solid var(--bd);border-radius:18px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.q-pc h4{margin:0;font-size:15px;font-weight:800}
+.q-pr{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--bd);padding-bottom:10px}
+.q-pr i{width:38px;height:38px;border-radius:10px;background:var(--sf);display:grid;place-items:center;color:var(--g);font-style:normal}
+.q-pr div{flex:1;display:grid}.q-pr b{font-size:14px}.q-pr small{color:var(--in);font-size:11px}
+.q-pin{width:78px;height:38px;border:1.5px solid var(--bd);border-radius:10px;display:grid;place-items:center;font-weight:700;font-size:15px}
+.q-pin s{text-decoration:none;visibility:hidden}
+.qd:is([data-p="1"],[data-p="2"]) .q-pv1 s,.qd[data-p="2"] .q-pv2 s{visibility:visible}
+.qd[data-p="1"] .q-pv1,.qd[data-p="2"] .q-pv2{border-color:var(--g)}
+.q-tot{display:flex;justify-content:space-between;font-size:14px;color:var(--mu)}
+.q-tot b{color:#1D1D1B;font-size:20px}
+.q-tot b s{text-decoration:none;display:none}.qd[data-p="2"] .q-tot b s{display:inline}.qd[data-p="2"] .q-tot b u{display:none}.q-tot b u{text-decoration:none;color:var(--mu)}
+.q-sendinv{margin-top:auto;background:var(--g);color:#fff;text-align:center;border-radius:12px;padding:12px;font-weight:800;opacity:.35;transition:opacity .3s}
+.qd[data-p="2"] .q-sendinv{opacity:1}
+/* بورتفوليو حسين: الموقع على تابلت + جوال، أبيض وأسود */
+.hd{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;color:#fff;--mu:rgba(255,255,255,.58);--ln:rgba(255,255,255,.16)}
+.hd .cur svg path{fill:#fff;stroke:#111}
+.hd .cur::after{border-color:#fff}
+.h-ph{position:absolute;right:20px;top:20px;width:390px;height:800px;border:10px solid #2a2a2a;border-radius:52px;background:#000;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.9)}
+.h-tab{position:absolute;left:20px;top:150px;width:720px;height:540px;border:14px solid #2a2a2a;border-radius:36px;background:#000;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.9)}
+.h-glass{background:linear-gradient(180deg,rgba(255,255,255,.1),rgba(255,255,255,.03));border:1px solid var(--ln);border-radius:18px;backdrop-filter:blur(14px)}
+.h-hdr{position:absolute;z-index:3;top:12px;inset-inline:12px;display:flex;align-items:center;justify-content:space-between;padding:7px 8px 7px 12px;border-radius:99px}
+.h-hdr img{width:30px;height:30px}
+.h-hdr nav{display:flex;align-items:center;gap:14px;font-size:12px}
+.h-hdr nav b{font-weight:400;border:1px solid var(--ln);border-radius:99px;padding:3px 9px;font-size:11px}
+.h-hdr nav span:last-child{background:#fff;color:#000;border-radius:99px;padding:5px 13px}
+.h-view{position:absolute;inset:0;opacity:0;transition:opacity .45s;pointer-events:none}
+.hd[data-v=hero] .h-v1,.hd[data-v=proj] .h-v2,.hd[data-v=lb] .h-v2,.hd[data-v=lb] .h-v3{opacity:1}
+.h-bg{position:absolute;inset:0;background:#000}
+.h-bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .8s,transform 3s ease-out}
+.h-bg .h-im1{filter:grayscale(1) brightness(.62) contrast(1.1);transform:scale(1.12)}
+.hd[data-c="2"] .h-bg .h-im1{transform:scale(1.32) translateX(-6%)}
+.h-bg .h-im2{opacity:0;filter:brightness(1.1)}
+.hd[data-c="3"] .h-bg .h-im2{opacity:1}.hd[data-c="3"] .h-bg .h-im1{opacity:0}
+.h-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(0,0,0,.85),rgba(0,0,0,.1) 70%)}
+.h-ch{position:absolute;right:34px;top:120px;width:330px;opacity:0;transform:translateY(16px);transition:opacity .5s,transform .5s}
+.hd[data-c="1"] .h-ch1,.hd[data-c="2"] .h-ch2,.hd[data-c="3"] .h-ch3{opacity:1;transform:none}
+.h-eye{font-size:12px;color:var(--mu);margin:0 0 8px}
+.h-ch1 h1{font-size:64px;font-weight:300;line-height:1.1;margin:0 0 12px}
+.h-ch p{margin:0;font-size:14px;line-height:1.8;color:rgba(255,255,255,.85);font-weight:300}
+.h-ch.h-glass{padding:20px 22px;top:150px;width:300px}
+.h-ch h2{font-size:28px;font-weight:300;margin:0 0 6px}
+.h-num{display:block;font-size:12px;color:var(--mu);direction:ltr;text-align:left}
+.h-btn{display:inline-block;margin-top:14px;background:#fff;color:#000;border-radius:99px;padding:7px 16px;font-size:13px}
+.h-hud{position:absolute;left:18px;bottom:18px;display:flex;align-items:center;gap:10px;padding:6px 14px;border-radius:99px;font-size:11px}
+.h-hud i{display:block;width:70px;height:2px;background:var(--ln);position:relative}
+.h-hud i::after{content:"";position:absolute;inset-block:0;right:0;width:17%;background:#fff;transition:width .6s}
+.hd[data-c="2"] .h-hud i::after{width:34%}.hd[data-c="3"] .h-hud i::after{width:100%}
+.h-hud em{font-style:normal;direction:ltr}.h-hud em s{text-decoration:none;display:none}
+.hd[data-c="1"] .h-n1,.hd[data-c="2"] .h-n2,.hd[data-c="3"] .h-n3{display:inline}
+.h-v2{background:#000;padding:72px 26px 0}
+.h-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:12px}
+.h-head h2{font-size:26px;font-weight:300;margin:0}
+.h-head small{font-size:11px;color:var(--mu)}
+.h-fil{display:flex;gap:6px;margin-bottom:12px}
+.h-fil span{border:1px solid var(--ln);border-radius:99px;padding:4px 11px;font-size:11px;color:var(--mu);transition:background .25s,color .25s}
+.h-fil span small{font-size:10px;opacity:.7;margin-inline-start:3px}
+.hd[data-f=all] .h-fa,.hd[data-f=villa] .h-fv{background:#fff;color:#000;border-color:#fff}
+.h-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.h-pl{display:none;position:relative;height:150px;border-radius:14px;overflow:hidden;border:1px solid var(--ln)}
+.h-pl img{width:100%;height:100%;object-fit:cover;filter:grayscale(.25)}
+.h-pl div{position:absolute;inset-inline:6px;bottom:6px;padding:6px 10px;border-radius:10px;background:rgba(0,0,0,.55);backdrop-filter:blur(8px);display:grid}
+.h-pl b{font-weight:400;font-size:13px}.h-pl small{font-size:10px;color:var(--mu)}
+.hd[data-f=all] .g-a,.hd[data-f=villa] .g-v{display:block;animation:popA .35s both}
+.h-v3{background:rgba(0,0,0,.92);padding:16px 20px;display:flex;flex-direction:column;gap:10px}
+.h-lbt{display:flex;justify-content:space-between;align-items:center;font-size:14px}
+.h-lbt small{color:var(--mu);margin-inline-start:8px;direction:ltr;display:inline-block}
+.h-lbt small s{text-decoration:none;display:none}
+.hd[data-l="1"] .h-c1,.hd[data-l="2"] .h-c2{display:inline}
+.h-x,.h-nx{width:32px;height:32px;border:1px solid var(--ln);border-radius:50%;display:grid;place-items:center;font-size:13px}
+.h-lbi{flex:1;position:relative;border-radius:14px;overflow:hidden}
+.h-lbi img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .4s;background:#000}
+.h-lbi .h-l2{opacity:0}.hd[data-l="2"] .h-lbi .h-l2{opacity:1}
+.h-nx{position:absolute;left:30px;top:50%;background:rgba(0,0,0,.6)}
+/* الجوال */
+.h-mhdr{position:absolute;z-index:3;top:46px;inset-inline:14px;display:flex;justify-content:space-between;align-items:center;padding:6px 8px 6px 12px;border-radius:99px;font-size:12px}
+.h-mhdr img{width:28px;height:28px}
+.h-mhdr div{display:flex;gap:8px;align-items:center}
+.h-mhdr b{font-weight:400;border:1px solid var(--ln);border-radius:99px;padding:3px 10px;font-size:11px}
+.h-mhdr span{background:#fff;color:#000;border-radius:99px;padding:5px 12px}
+.h-mbody{position:absolute;inset:0;transition:transform 1.4s cubic-bezier(.6,0,.2,1)}
+.hd[data-m="1"] .h-mbody{transform:translateY(-780px)}
+.h-mhero{position:relative;height:780px}
+.h-mhero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) brightness(.5)}
+.h-mhero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#000 8%,transparent 60%)}
+.h-mtx{position:absolute;z-index:1;inset-inline:22px;bottom:110px}
+.h-mtx h1{font-size:54px;font-weight:300;line-height:1.08;margin:0 0 12px}
+.h-mtx p{margin:0;font-size:14px;line-height:1.8;color:rgba(255,255,255,.85)}
+.h-mab{padding:90px 22px 0}
+.h-mab h2{font-size:26px;font-weight:300;line-height:1.35;margin:0 0 16px}
+.h-stats{display:grid;gap:10px}
+.h-stats div{padding:14px 16px}
+.h-stats strong{display:block;font-size:26px;font-weight:300;direction:ltr;text-align:start}
+.h-stats span{font-size:12px;color:var(--mu)}
+.h-en{display:none}
+.hd[data-lang=en] .h-ar{display:none}.hd[data-lang=en] .h-en{display:block}
+.hd[data-lang=en] .h-mtx,.hd[data-lang=en] .h-mab{direction:ltr;text-align:left}
 /* باقي الأقسام */
 .head{display:flex;justify-content:space-between;align-items:end;gap:20px 40px;flex-wrap:wrap;margin-bottom:clamp(32px,4vw,52px)}
 .head p{max-width:30em}
@@ -428,7 +600,7 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
   <div class="night" id="night">
     <section class="wrap hero">
       <div>
-        <h1>أتـــرجم<br><span class="soft">الأفـــكار</span></h1>
+        <h1 class="one">أتـــرجم <span class="soft">الأفـــكار</span></h1>
         <div class="divider" aria-hidden="true"><span></span><i></i><span></span></div>
         <p class="tag">لتصاميم ومنتجات تليق بها.</p>
         <p class="lead">خرّيجة نظم معلومات حاسوبية، أشتغل في المساحة التي يلتقي فيها الكود بالتصميم والتسويق، لأبني منتجات رقمية تُفهم من أول نظرة.</p>
@@ -451,35 +623,148 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
         <article class="card">
           <a class="mock" href="https://baqala-app.vercel.app/" target="_blank" rel="noopener" aria-label="افتح تطبيق قرشين">
             <div class="mbar" aria-hidden="true"><s></s><s></s><s></s></div>
-            <div class="stage qirshein-stage" aria-hidden="true">
-              <video id="qirshein-demo" src="qirshein-demo.mp4" poster="qirshein-poster.webp" preload="none" muted playsinline loop></video>
+            <div class="stage vid duo-stage" aria-hidden="true">
+              <div class="duo qd" data-s="0" data-o="pricing" data-b="none" data-v="board" data-t="0" data-i="0" data-p="0">
+                <div class="q-tab">
+                  <div class="q-tbar"><span>طلبات البقالة <svg class="q-bell" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 20a2 2 0 0 0 4 0"/></svg></span><small>● بقالة الحي · مفتوحة</small></div>
+                  <div class="q-board">
+                    <div class="q-cols">
+                      <div class="q-col q-c1"><div class="q-col-h">تحتاج تسعير</div><p class="q-empty">ما فيه طلبات هنا</p>
+                        <div class="q-oc q-o1"><div class="q-oh"><b>#128 · نورة</b><small>الحين</small></div><p>استلام من البقالة · غرضين</p><span data-go="q-price">سعّر الطلب</span></div></div>
+                      <div class="q-col q-c2"><div class="q-col-h">بانتظار موافقة الزبون</div><p class="q-empty">ما فيه طلبات هنا</p>
+                        <div class="q-oc q-o2"><div class="q-oh"><b>#128 · نورة</b><small>الحين</small></div><p>أرسلت الفاتورة</p><em>17.00 ر.س</em></div></div>
+                      <div class="q-col q-c3"><div class="q-col-h">جهّزها</div><p class="q-empty">ما فيه طلبات هنا</p>
+                        <div class="q-oc q-o3"><div class="q-oh"><b>#128 · نورة</b><small>وافقت</small></div><p>كاش عند الاستلام</p><span data-go="q-ready">جاهز</span></div></div>
+                      <div class="q-col q-c4"><div class="q-col-h">جاهزة للاستلام</div><p class="q-empty">ما فيه طلبات هنا</p>
+                        <div class="q-oc q-o4"><div class="q-oh"><b>#128 · نورة</b><small>جاهز</small></div><p>بانتظار وصول الزبون</p><span data-go="q-deliver">تم التسليم</span></div></div>
+                    </div>
+                    <div class="q-done">✓ تم تسليم طلب #128</div>
+                  </div>
+                  <div class="q-price">
+                    <div class="q-pwrap">
+                      <div class="q-pc">
+                        <h4>سعّر الطلب #128</h4>
+                        <div class="q-pr"><i>🧺</i><div><b>1 × حليب طازج</b><small>كتبه الزبون</small></div><span class="q-pin q-pv1" data-go="q-p1"><s>12</s></span></div>
+                        <div class="q-pr"><i>🧺</i><div><b>1 × خبز بر</b><small>كتبه الزبون</small></div><span class="q-pin q-pv2" data-go="q-p2"><s>5</s></span></div>
+                        <div class="q-tot"><span>الإجمالي</span><b><s>17.00 ر.س</s><u>—</u></b></div>
+                      </div>
+                      <div class="q-pc">
+                        <h4>الزبون</h4>
+                        <div class="q-tot"><span>الاسم</span><span>نورة</span></div>
+                        <div class="q-tot"><span>الاستلام</span><span>من البقالة</span></div>
+                        <div class="q-tot"><span>الدفع</span><span>كاش</span></div>
+                        <span class="q-sendinv" data-go="q-inv">أرسل الفاتورة</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="q-ph">
+                  <div class="q-scr q-s0">
+                    <div class="q-hi"><b>هلا نورة 👋</b><small>بقالات حيّك، الأقرب أول</small></div>
+                    <div class="q-card" data-go="q-store">
+                      <div class="q-st"><img src="qirshein-icon.png" alt=""><div><b>بقالة الحي</b><small>حي الندى · 600 م · 24 ساعة</small></div><span class="q-open">مفتوحة</span></div>
+                      <div class="q-bdg"><span>توصيل 7 ر.س</span><span>استلام من البقالة</span></div>
+                    </div>
+                    <div class="q-card"><div class="q-st"><img src="qirshein-icon.png" alt="" style="filter:grayscale(1);opacity:.6"><div><b>تموينات الندى</b><small>حي الندى · 1.2 كم</small></div><span class="q-open">مفتوحة</span></div></div>
+                    <div class="q-tabs"><span class="on">البقالات</span><span>طلباتي</span><span>حسابي</span></div>
+                  </div>
+                  <div class="q-scr q-s1">
+                    <div class="q-bar">بقالة الحي<i>→</i></div>
+                    <div class="q-card">
+                      <div class="q-st"><div><b>بقالة الحي</b><small>حي الندى · 600 م · 24 ساعة</small></div><span class="q-open">مفتوحة</span></div>
+                      <p class="q-note">اختر أغراضك، والبقالة تسعّر طلبك وترسل لك الفاتورة. ما يتجهز شي إلا بعد ما توافق عليها.</p>
+                    </div>
+                    <div class="q-card">
+                      <p class="q-h">تبي شي معيّن؟ اكتبه أو صوّره</p>
+                      <div class="q-in"><div class="q-field"><span class="q-ph1">مثلاً: خبز صامولي 3</span><span class="q-ty q-ty1">حليب طازج</span><span class="q-ty q-ty2">خبز بر</span></div><span class="q-add" data-go="q-add">أضف</span></div>
+                      <div class="q-two"><span>صوّر المنتج</span><span>صوّر قائمتك</span></div>
+                    </div>
+                    <div class="q-items">
+                      <div class="q-it q-it1"><i>1</i>حليب طازج<small>كتبته أنت</small></div>
+                      <div class="q-it q-it2"><i>1</i>خبز بر<small>كتبته أنت</small></div>
+                    </div>
+                    <div class="q-send" data-go="q-send">أرسل الطلب (2)</div>
+                  </div>
+                  <div class="q-scr q-s2">
+                    <div class="q-bar">طلب #128<i>→</i></div>
+                    <div class="q-stat">
+                      <div class="q-lab q-l1">البقالة تراجع طلبك وتسعّره</div><div class="q-lab q-l2">وصلت الفاتورة: راجعها ووافق</div><div class="q-lab q-l3">البقالة تجهّز طلبك</div><div class="q-lab q-l4">طلبك جاهز للاستلام</div><div class="q-lab q-l5">تم التسليم، بالعافية 💚</div>
+                      <div class="q-steps"><span class="q-k1">بانتظار التسعير</span><span class="q-k2">بانتظار موافقتك</span><span class="q-k3">قيد التجهيز</span><span class="q-k4">جاهز</span><span class="q-k5">تم التسليم</span></div>
+                    </div>
+                    <div class="q-inv"><b>البقالة سعّرت طلبك: الإجمالي 17 ر.س</b><small>راجع الفاتورة، وإذا وافقت تبدأ البقالة التجهيز.</small><div><span class="ok" data-go="q-ok">موافق، جهّزوه</span><span>ما يناسبني</span></div></div>
+                    <div class="q-det"><p><small>البقالة</small>بقالة الحي</p><p><small>الاستلام</small>من البقالة</p><p><small>الدفع</small>كاش عند الاستلام</p></div>
+                  </div>
+                </div>
+                <span class="cur" aria-hidden="true"><svg viewBox="0 0 24 24" width="34" height="34"><path d="M5 3l14 8-6 1.5L10 19z" fill="#111" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+              </div>
             </div>
           </a>
           <div class="info">
             <div class="meta"><h3>قرشين</h3><span class="muted small">تطبيق جوال وويب</span></div>
             <p class="muted">تطبيق لطلب المقاضي من بقالات الحي. يرسل العميل قائمته، وتسعّر البقالة الطلب وترسل الفاتورة. بعد الموافقة، يتابع العميل طلبه لين يوصله أو يستلمه.</p>
             <div class="chips"><span class="chip">React Native</span><span class="chip">Expo</span><span class="chip">Supabase</span></div>
-            <div class="qirshein-links">
-              <a class="more" href="https://baqala-app.vercel.app/" target="_blank" rel="noopener">جرّب التطبيق ←</a>
-              <button class="qirshein-toggle" type="button" aria-label="شغّل ديمو قرشين" aria-controls="qirshein-demo" data-playing="false" hidden>
-                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="qirshein-play" d="M8 5v14l11-7z"/><path class="qirshein-pause" d="M7 5h4v14H7zm6 0h4v14h-4z"/></svg>
-              </button>
-            </div>
+            <a class="more" href="https://baqala-app.vercel.app/" target="_blank" rel="noopener">جرّب التطبيق ←</a>
           </div>
         </article>
 
         <article class="card">
-          <a class="mock" href="#" aria-label="وجهة فن">
+          <a class="mock" href="#" aria-label="موقع حسين بن عفيف للتصميم المعماري">
             <div class="mbar" aria-hidden="true"><s></s><s></s><s></s></div>
-            <div class="stage" aria-hidden="true">
-              <div class="poster"><div class="mono">و ف</div><b>وجهة فن</b><span>مهرجان فني مجتمعي · يومان</span></div>
+            <div class="stage vid duo-stage" aria-hidden="true" style="background:#0b0b0b">
+              <div class="duo hd" data-v="hero" data-c="1" data-f="all" data-l="1" data-lang="ar" data-m="0">
+                <div class="h-tab" data-go="h-tour">
+                  <div class="h-hdr h-glass"><img src="h-logo.png" alt=""><nav><span>الجولة</span><span>المشاريع</span><span>عنّي</span><b>EN</b><span>راسلني</span></nav></div>
+                  <div class="h-view h-v1">
+                    <div class="h-bg"><img class="h-im1" src="h-hero.jpg" alt=""><img class="h-im2" src="h-draw.jpg" alt=""></div>
+                    <div class="h-ch h-ch1"><p class="h-eye">تصميم واستشارات معمارية</p><h1>حسين<br>بن عفيف</h1><p>عمارة حديثة بخطوط هادئة وكتل واضحة، في جدّة ومكة والرياض.</p></div>
+                    <div class="h-ch h-ch2 h-glass"><span class="h-num">02</span><p class="h-eye">مشروع مختار · الرياض</p><h2>فيلا الرياض</h2><p>أرض مساحتها ٥٥٠ م²، بكتل بيضاء نقية تتقاطع مع خطوط الزجاج الداكن.</p></div>
+                    <div class="h-ch h-ch3 h-glass"><span class="h-num">06</span><p class="h-eye">الرسم المعماري</p><h2>كل شي يبدأ بخط</h2><p>نفس المبنى كما يُرسم على الورق قبل أن يُبنى.</p><span class="h-btn" data-go="h-see">شوف المشاريع ←</span></div>
+                    <div class="h-hud h-glass"><em><s class="h-n1"><b>01</b>/06</s><s class="h-n2"><b>02</b>/06</s><s class="h-n3"><b>06</b>/06</s></em><i></i><span>فيلا الرياض</span></div>
+                  </div>
+                  <div class="h-view h-v2">
+                    <div class="h-head"><div><p class="h-eye">أعمال مختارة</p><h2>١٤ مشروعاً في جدّة والرياض</h2></div><small>كل الأعمال على إنستغرام ←</small></div>
+                    <div class="h-fil"><span class="h-fa">الكل<small>١٤</small></span><span class="h-fv" data-go="h-villa">فلل<small>٧</small></span><span>عمائر سكنية<small>٣</small></span><span>تجاري وفندقي<small>٣</small></span><span>شاليهات<small>١</small></span></div>
+                    <div class="h-grid">
+                      <div class="h-pl g-a"><img src="h-p01.jpg" alt=""><div><b>عمارة سكنية</b><small>جدّة</small></div></div>
+                      <div class="h-pl g-a g-v"><img src="h-p02.jpg" alt=""><div><b>فيلا سكنية</b><small>أبحر، جدّة</small></div></div>
+                      <div class="h-pl g-a g-v" data-go="h-plate"><img src="h-hero.jpg" alt=""><div><b>فيلا سكنية</b><small>الرياض</small></div></div>
+                      <div class="h-pl g-a"><img src="h-p04.jpg" alt=""><div><b>عمارة سكنية</b><small>جدّة</small></div></div>
+                      <div class="h-pl g-a g-v"><img src="h-p05.jpg" alt=""><div><b>فيلا سكنية</b><small>جدّة</small></div></div>
+                      <div class="h-pl g-a"><img src="h-p06.jpg" alt=""><div><b>مبنى مكاتب ومحلات</b><small>جدّة</small></div></div>
+                      <div class="h-pl g-v"><img src="h-p07.jpg" alt=""><div><b>فيلا سكنية</b><small>جدّة</small></div></div>
+                      <div class="h-pl g-v"><img src="h-p08.jpg" alt=""><div><b>فيلا سكنية</b><small>وادي حنيفة، الرياض</small></div></div>
+                      <div class="h-pl g-v"><img src="h-p10.jpg" alt=""><div><b>فيلا بفناء داخلي</b><small>أبحر، جدّة</small></div></div>
+                    </div>
+                  </div>
+                  <div class="h-view h-v3">
+                    <div class="h-lbt"><div><b>فيلا سكنية · الرياض</b><small><s class="h-c1">1 / 2</s><s class="h-c2">2 / 2</s></small></div><span class="h-x" data-go="h-x">✕</span></div>
+                    <div class="h-lbi"><img src="h-hero.jpg" alt=""><img class="h-l2" src="h-draw.jpg" alt=""></div>
+                    <span class="h-nx" data-go="h-next">←</span>
+                  </div>
+                </div>
+                <div class="h-ph" data-go="h-phone">
+                  <div class="h-mbody">
+                    <div class="h-mhero"><img src="h-hero.jpg" alt="">
+                      <div class="h-mtx h-ar"><p class="h-eye">تصميم واستشارات معمارية</p><h1>حسين<br>بن عفيف</h1><p>عمارة حديثة بخطوط هادئة وكتل واضحة، في جدّة ومكة والرياض.</p></div>
+                      <div class="h-mtx h-en"><p class="h-eye">Architectural design &amp; consulting</p><h1>Hussain<br>BinAfif</h1><p>Modern architecture of calm lines and clear volumes, in Jeddah, Makkah and Riyadh.</p></div>
+                    </div>
+                    <div class="h-mab">
+                      <div class="h-ar"><p class="h-eye">عنّي</p><h2>أنا حسين بن عفيف، مهندس معماري</h2>
+                        <div class="h-stats"><div class="h-glass"><strong>10+</strong><span>سنوات خبرة</span></div><div class="h-glass"><strong>M.Arch</strong><span>ماجستير عمارة، جامعة ميامي ٢٠١٨</span></div><div class="h-glass"><strong>SCE · AIA</strong><span>عضو الهيئة السعودية للمهندسين والمعهد الأمريكي للمعماريين</span></div></div></div>
+                      <div class="h-en"><p class="h-eye">About</p><h2>I’m Hussain BinAfif, an architect</h2>
+                        <div class="h-stats"><div class="h-glass"><strong>10+</strong><span>Years of experience</span></div><div class="h-glass"><strong>M.Arch</strong><span>Master of Architecture, University of Miami, 2018</span></div><div class="h-glass"><strong>SCE · AIA</strong><span>Member of the Saudi Council of Engineers and the American Institute of Architects</span></div></div></div>
+                    </div>
+                  </div>
+                  <div class="h-mhdr h-glass"><img src="h-logo.png" alt=""><div><b data-go="h-en"><i class="h-ar" style="font-style:normal">EN</i><i class="h-en" style="font-style:normal">ع</i></b><span>راسلني</span></div></div>
+                </div>
+                <span class="cur" aria-hidden="true"><svg viewBox="0 0 24 24" width="34" height="34"><path d="M5 3l14 8-6 1.5L10 19z" fill="#111" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+              </div>
             </div>
           </a>
           <div class="info">
-            <div class="meta"><h3>وجهة فن</h3><span class="muted small">هوية بصرية</span></div>
-            <p class="muted">هوية لمهرجان فني مجتمعي ضمن برنامج Career Link: شعار من حرفي الواو والفاء تنطلق بينهما أشعة، مع لوحة ألوان وخطّين وبوستر A3.</p>
-            <div class="chips"><span class="chip">شعار</span><span class="chip">لوحة ألوان</span><span class="chip">بوستر A3</span></div>
-            <a class="more" href="#">اقرأ القصة ←</a>
+            <div class="meta"><h3>حسين بن عفيف للتصميم</h3><span class="muted small">موقع بورتفوليو</span></div>
+            <p class="muted">موقع لمهندس معماري: جولة ثلاثية الأبعاد في فيلا الرياض تتحرك مع السكرول، و١٤ مشروعاً بفلاتر ومعرض صور، ونسخة عربية وإنجليزية.</p>
+            <div class="chips"><span class="chip">Three.js</span><span class="chip">HTML · CSS · JS</span><span class="chip">عربي / English</span></div>
           </div>
         </article>
 
@@ -748,41 +1033,6 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
   }
   const dots = [...prog.children];
 
-  const qirsheinDemo = document.getElementById('qirshein-demo');
-  const qirsheinToggle = sec.querySelector('.qirshein-toggle');
-  let qirsheinCentered = reduce;
-  let qirsheinVisible = false;
-  let qirsheinEnabled = !reduce;
-
-  const syncQirsheinDemo = () => {
-    if (qirsheinEnabled && qirsheinCentered && qirsheinVisible && !document.hidden) {
-      qirsheinDemo.play().catch(() => {});
-    } else {
-      qirsheinDemo.pause();
-    }
-  };
-
-  new IntersectionObserver(([entry]) => {
-    qirsheinVisible = entry.intersectionRatio >= 0.5;
-    syncQirsheinDemo();
-  }, { threshold: 0.5 }).observe(qirsheinDemo);
-  document.addEventListener('visibilitychange', syncQirsheinDemo);
-
-  const updateQirsheinToggle = () => {
-    const playing = !qirsheinDemo.paused;
-    sec.querySelectorAll('.qirshein-toggle').forEach((button) => {
-      button.dataset.playing = String(playing);
-      button.setAttribute('aria-label', playing ? 'أوقف ديمو قرشين مؤقتًا' : 'شغّل ديمو قرشين');
-    });
-  };
-  qirsheinDemo.addEventListener('play', updateQirsheinToggle);
-  qirsheinDemo.addEventListener('pause', updateQirsheinToggle);
-  sec.addEventListener('click', (event) => {
-    if (!event.target.closest('.qirshein-toggle')) return;
-    qirsheinEnabled = qirsheinDemo.paused;
-    syncQirsheinDemo();
-  });
-  qirsheinToggle.hidden = false;
 
   const layout = () => {
     const vw = innerWidth, vh = innerHeight;
@@ -803,11 +1053,6 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
     const total = r.height - innerHeight;
     const p = clamp(-r.top / total, 0, 1);
     const t = -1 + p * (n - 1 + 2);
-    const centered = Math.abs(t) < 0.45;
-    if (centered !== qirsheinCentered) {
-      qirsheinCentered = centered;
-      syncQirsheinDemo();
-    }
 
     cards.forEach((c, i) => {
       const d = i - t;
@@ -887,7 +1132,7 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
       [20000, (a) => a.hide()],
     ], 21000);
 
-    const duo = document.querySelector('.duo');
+    const duo = document.querySelector('.duo:not(.qd):not(.hd)');
     if (duo) director(duo, [
       [0, (a) => { a.set('s', '1'); a.set('c', 'drinks'); a.set('o', 'new'); a.set('b', 'none'); a.cls('added', false); a.hide(); }],
       [1700, (a) => a.go('signin')], [2400, (a) => a.tap()],
@@ -903,6 +1148,44 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
       [18300, (a) => a.go('act-ready')], [19100, (a) => { a.tap(); a.set('b', 'done'); a.set('o', 'done'); }],
       [19700, (a) => a.hide()],
     ], 23000);
+
+    // قرشين: العميل يرسل قائمته، البقالة تسعّر، العميل يوافق، والبقالة تجهّز وتسلّم
+    const qd = document.querySelector('.qd');
+    if (qd) director(qd, [
+      [0, (a) => { a.set('s', '0'); a.set('o', 'pricing'); a.set('b', 'none'); a.set('v', 'board'); a.set('t', '0'); a.set('i', '0'); a.set('p', '0'); a.hide(); }],
+      [900, (a) => a.go('q-store')], [1700, (a) => { a.tap(); a.set('s', '1'); }],
+      [2500, (a) => a.set('t', '1')],
+      [3500, (a) => a.go('q-add')], [4200, (a) => { a.tap(); a.set('i', '1'); a.set('t', '0'); }],
+      [4700, (a) => a.set('t', '2')],
+      [5700, (a) => a.go('q-add')], [6400, (a) => { a.tap(); a.set('i', '2'); a.set('t', '0'); }],
+      [7100, (a) => a.go('q-send')], [7900, (a) => { a.tap(); a.set('s', '2'); a.set('o', 'pricing'); a.set('b', 'new'); }],
+      [9200, (a) => a.go('q-price')], [10000, (a) => { a.tap(); a.set('v', 'price'); }],
+      [10800, (a) => a.go('q-p1')], [11500, (a) => { a.tap(); a.set('p', '1'); }],
+      [12200, (a) => a.go('q-p2')], [12900, (a) => { a.tap(); a.set('p', '2'); }],
+      [13700, (a) => a.go('q-inv')], [14500, (a) => { a.tap(); a.set('v', 'board'); a.set('b', 'wait'); a.set('o', 'approve'); }],
+      [15800, (a) => a.go('q-ok')], [16600, (a) => { a.tap(); a.set('o', 'prep'); a.set('b', 'prep'); }],
+      [17900, (a) => a.go('q-ready')], [18700, (a) => { a.tap(); a.set('b', 'ready'); a.set('o', 'ready'); }],
+      [20100, (a) => a.go('q-deliver')], [20900, (a) => { a.tap(); a.set('b', 'done'); a.set('o', 'done'); }],
+      [21600, (a) => a.hide()],
+    ], 25000);
+
+    // موقع حسين: جولة الفيلا، المشاريع والفلاتر، معرض الصور، والنسخة الإنجليزية على الجوال
+    const hd = document.querySelector('.hd');
+    if (hd) director(hd, [
+      [0, (a) => { a.set('v', 'hero'); a.set('c', '1'); a.set('f', 'all'); a.set('l', '1'); a.set('lang', 'ar'); a.set('m', '0'); a.hide(); }],
+      [900, (a) => a.go('h-tour')], [1900, (a) => a.set('c', '2')],
+      [3700, (a) => a.set('c', '3')],
+      [5000, (a) => a.go('h-see')], [5800, (a) => { a.tap(); a.set('v', 'proj'); }],
+      [6900, (a) => a.go('h-villa')], [7700, (a) => { a.tap(); a.set('f', 'villa'); }],
+      [8800, (a) => a.go('h-plate')], [9600, (a) => { a.tap(); a.set('v', 'lb'); a.set('l', '1'); }],
+      [10800, (a) => a.go('h-next')], [11600, (a) => { a.tap(); a.set('l', '2'); }],
+      [13000, (a) => a.go('h-x')], [13800, (a) => { a.tap(); a.set('v', 'proj'); }],
+      [15000, (a) => a.go('h-en')], [15800, (a) => { a.tap(); a.set('lang', 'en'); }],
+      [17200, (a) => a.go('h-phone')], [17800, (a) => a.set('m', '1')],
+      [20200, (a) => a.set('m', '0')],
+      [21200, (a) => a.go('h-en')], [22000, (a) => { a.tap(); a.set('lang', 'ar'); }],
+      [22600, (a) => a.hide()],
+    ], 25000);
   }
 
   let ticking = false;
