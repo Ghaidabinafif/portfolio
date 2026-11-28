@@ -378,89 +378,9 @@ header.top.dark .btn.solid{background:#f5f5f3;color:#0b0b0b;border-color:#f5f5f3
 .q-tot b s{text-decoration:none;display:none}.qd[data-p="2"] .q-tot b s{display:inline}.qd[data-p="2"] .q-tot b u{display:none}.q-tot b u{text-decoration:none;color:var(--mu)}
 .q-sendinv{margin-top:auto;background:var(--g);color:#fff;text-align:center;border-radius:12px;padding:12px;font-weight:800;opacity:.35;transition:opacity .3s}
 .qd[data-p="2"] .q-sendinv{opacity:1}
-/* بورتفوليو حسين: الموقع على تابلت + جوال، أبيض وأسود */
-.hd{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;color:#fff;--mu:rgba(255,255,255,.58);--ln:rgba(255,255,255,.16)}
-.hd .cur svg path{fill:#fff;stroke:#111}
-.hd .cur::after{border-color:#fff}
-.h-ph{position:absolute;right:20px;top:20px;width:390px;height:800px;border:10px solid #2a2a2a;border-radius:52px;background:#000;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.9)}
-.h-tab{position:absolute;left:20px;top:150px;width:720px;height:540px;border:14px solid #2a2a2a;border-radius:36px;background:#000;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.9)}
-.h-glass{background:linear-gradient(180deg,rgba(255,255,255,.1),rgba(255,255,255,.03));border:1px solid var(--ln);border-radius:18px;backdrop-filter:blur(14px)}
-.h-hdr{position:absolute;z-index:3;top:12px;inset-inline:12px;display:flex;align-items:center;justify-content:space-between;padding:7px 8px 7px 12px;border-radius:99px}
-.h-hdr img{width:30px;height:30px}
-.h-hdr nav{display:flex;align-items:center;gap:14px;font-size:12px}
-.h-hdr nav b{font-weight:400;border:1px solid var(--ln);border-radius:99px;padding:3px 9px;font-size:11px}
-.h-hdr nav span:last-child{background:#fff;color:#000;border-radius:99px;padding:5px 13px}
-.h-view{position:absolute;inset:0;opacity:0;transition:opacity .45s;pointer-events:none}
-.hd[data-v=hero] .h-v1,.hd[data-v=proj] .h-v2,.hd[data-v=lb] .h-v2,.hd[data-v=lb] .h-v3{opacity:1}
-.h-bg{position:absolute;inset:0;background:#000}
-.h-bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .8s,transform 3s ease-out}
-.h-bg .h-im1{filter:grayscale(1) brightness(.62) contrast(1.1);transform:scale(1.12)}
-.hd[data-c="2"] .h-bg .h-im1{transform:scale(1.32) translateX(-6%)}
-.h-bg .h-im2{opacity:0;filter:brightness(1.1)}
-.hd[data-c="3"] .h-bg .h-im2{opacity:1}.hd[data-c="3"] .h-bg .h-im1{opacity:0}
-.h-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(0,0,0,.85),rgba(0,0,0,.1) 70%)}
-.h-ch{position:absolute;right:34px;top:120px;width:330px;opacity:0;transform:translateY(16px);transition:opacity .5s,transform .5s}
-.hd[data-c="1"] .h-ch1,.hd[data-c="2"] .h-ch2,.hd[data-c="3"] .h-ch3{opacity:1;transform:none}
-.h-eye{font-size:12px;color:var(--mu);margin:0 0 8px}
-.h-ch1 h1{font-size:64px;font-weight:300;line-height:1.1;margin:0 0 12px}
-.h-ch p{margin:0;font-size:14px;line-height:1.8;color:rgba(255,255,255,.85);font-weight:300}
-.h-ch.h-glass{padding:20px 22px;top:150px;width:300px}
-.h-ch h2{font-size:28px;font-weight:300;margin:0 0 6px}
-.h-num{display:block;font-size:12px;color:var(--mu);direction:ltr;text-align:left}
-.h-btn{display:inline-block;margin-top:14px;background:#fff;color:#000;border-radius:99px;padding:7px 16px;font-size:13px}
-.h-hud{position:absolute;left:18px;bottom:18px;display:flex;align-items:center;gap:10px;padding:6px 14px;border-radius:99px;font-size:11px}
-.h-hud i{display:block;width:70px;height:2px;background:var(--ln);position:relative}
-.h-hud i::after{content:"";position:absolute;inset-block:0;right:0;width:17%;background:#fff;transition:width .6s}
-.hd[data-c="2"] .h-hud i::after{width:34%}.hd[data-c="3"] .h-hud i::after{width:100%}
-.h-hud em{font-style:normal;direction:ltr}.h-hud em s{text-decoration:none;display:none}
-.hd[data-c="1"] .h-n1,.hd[data-c="2"] .h-n2,.hd[data-c="3"] .h-n3{display:inline}
-.h-v2{background:#000;padding:72px 26px 0}
-.h-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:12px}
-.h-head h2{font-size:26px;font-weight:300;margin:0}
-.h-head small{font-size:11px;color:var(--mu)}
-.h-fil{display:flex;gap:6px;margin-bottom:12px}
-.h-fil span{border:1px solid var(--ln);border-radius:99px;padding:4px 11px;font-size:11px;color:var(--mu);transition:background .25s,color .25s}
-.h-fil span small{font-size:10px;opacity:.7;margin-inline-start:3px}
-.hd[data-f=all] .h-fa,.hd[data-f=villa] .h-fv{background:#fff;color:#000;border-color:#fff}
-.h-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.h-pl{display:none;position:relative;height:150px;border-radius:14px;overflow:hidden;border:1px solid var(--ln)}
-.h-pl img{width:100%;height:100%;object-fit:cover;filter:grayscale(.25)}
-.h-pl div{position:absolute;inset-inline:6px;bottom:6px;padding:6px 10px;border-radius:10px;background:rgba(0,0,0,.55);backdrop-filter:blur(8px);display:grid}
-.h-pl b{font-weight:400;font-size:13px}.h-pl small{font-size:10px;color:var(--mu)}
-.hd[data-f=all] .g-a,.hd[data-f=villa] .g-v{display:block;animation:popA .35s both}
-.h-v3{background:rgba(0,0,0,.92);padding:16px 20px;display:flex;flex-direction:column;gap:10px}
-.h-lbt{display:flex;justify-content:space-between;align-items:center;font-size:14px}
-.h-lbt small{color:var(--mu);margin-inline-start:8px;direction:ltr;display:inline-block}
-.h-lbt small s{text-decoration:none;display:none}
-.hd[data-l="1"] .h-c1,.hd[data-l="2"] .h-c2{display:inline}
-.h-x,.h-nx{width:32px;height:32px;border:1px solid var(--ln);border-radius:50%;display:grid;place-items:center;font-size:13px}
-.h-lbi{flex:1;position:relative;border-radius:14px;overflow:hidden}
-.h-lbi img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .4s;background:#000}
-.h-lbi .h-l2{opacity:0}.hd[data-l="2"] .h-lbi .h-l2{opacity:1}
-.h-nx{position:absolute;left:30px;top:50%;background:rgba(0,0,0,.6)}
-/* الجوال */
-.h-mhdr{position:absolute;z-index:3;top:46px;inset-inline:14px;display:flex;justify-content:space-between;align-items:center;padding:6px 8px 6px 12px;border-radius:99px;font-size:12px}
-.h-mhdr img{width:28px;height:28px}
-.h-mhdr div{display:flex;gap:8px;align-items:center}
-.h-mhdr b{font-weight:400;border:1px solid var(--ln);border-radius:99px;padding:3px 10px;font-size:11px}
-.h-mhdr span{background:#fff;color:#000;border-radius:99px;padding:5px 12px}
-.h-mbody{position:absolute;inset:0;transition:transform 1.4s cubic-bezier(.6,0,.2,1)}
-.hd[data-m="1"] .h-mbody{transform:translateY(-780px)}
-.h-mhero{position:relative;height:780px}
-.h-mhero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) brightness(.5)}
-.h-mhero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#000 8%,transparent 60%)}
-.h-mtx{position:absolute;z-index:1;inset-inline:22px;bottom:110px}
-.h-mtx h1{font-size:54px;font-weight:300;line-height:1.08;margin:0 0 12px}
-.h-mtx p{margin:0;font-size:14px;line-height:1.8;color:rgba(255,255,255,.85)}
-.h-mab{padding:90px 22px 0}
-.h-mab h2{font-size:26px;font-weight:300;line-height:1.35;margin:0 0 16px}
-.h-stats{display:grid;gap:10px}
-.h-stats div{padding:14px 16px}
-.h-stats strong{display:block;font-size:26px;font-weight:300;direction:ltr;text-align:start}
-.h-stats span{font-size:12px;color:var(--mu)}
-.h-en{display:none}
-.hd[data-lang=en] .h-ar{display:none}.hd[data-lang=en] .h-en{display:block}
-.hd[data-lang=en] .h-mtx,.hd[data-lang=en] .h-mab{direction:ltr;text-align:left}
+/* عرض موقع حسين (تسجيل من الموقع نفسه) */
+.stage.vstage{display:block;background:#000}
+.vstage video{display:block;width:100%;height:100%;object-fit:cover}
 /* باقي الأقسام */
 .head{display:flex;justify-content:space-between;align-items:end;gap:20px 40px;flex-wrap:wrap;margin-bottom:clamp(32px,4vw,52px)}
 .head p{max-width:30em}
@@ -621,7 +541,7 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
       <div class="coil" id="coil">
 
         <article class="card">
-          <a class="mock" href="https://baqala-app.vercel.app/" target="_blank" rel="noopener" aria-label="افتح تطبيق قرشين">
+          <div class="mock" aria-label="قرشين">
             <div class="mbar" aria-hidden="true"><s></s><s></s><s></s></div>
             <div class="stage vid duo-stage" aria-hidden="true">
               <div class="duo qd" data-s="0" data-o="pricing" data-b="none" data-v="board" data-t="0" data-i="0" data-p="0">
@@ -698,73 +618,26 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
                 <span class="cur" aria-hidden="true"><svg viewBox="0 0 24 24" width="34" height="34"><path d="M5 3l14 8-6 1.5L10 19z" fill="#111" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
               </div>
             </div>
-          </a>
+          </div>
           <div class="info">
             <div class="meta"><h3>قرشين</h3><span class="muted small">تطبيق جوال وويب</span></div>
             <p class="muted">تطبيق لطلب المقاضي من بقالات الحي. يرسل العميل قائمته، وتسعّر البقالة الطلب وترسل الفاتورة. بعد الموافقة، يتابع العميل طلبه لين يوصله أو يستلمه.</p>
             <div class="chips"><span class="chip">React Native</span><span class="chip">Expo</span><span class="chip">Supabase</span></div>
-            <a class="more" href="https://baqala-app.vercel.app/" target="_blank" rel="noopener">جرّب التطبيق ←</a>
           </div>
         </article>
 
         <article class="card">
-          <a class="mock" href="#" aria-label="موقع حسين بن عفيف للتصميم المعماري">
+          <a class="mock" href="https://hussain-binafif.onrender.com/" target="_blank" rel="noopener" aria-label="افتح موقع حسين بن عفيف للتصميم المعماري">
             <div class="mbar" aria-hidden="true"><s></s><s></s><s></s></div>
-            <div class="stage vid duo-stage" aria-hidden="true" style="background:#0b0b0b">
-              <div class="duo hd" data-v="hero" data-c="1" data-f="all" data-l="1" data-lang="ar" data-m="0">
-                <div class="h-tab" data-go="h-tour">
-                  <div class="h-hdr h-glass"><img src="h-logo.png" alt=""><nav><span>الجولة</span><span>المشاريع</span><span>عنّي</span><b>EN</b><span>راسلني</span></nav></div>
-                  <div class="h-view h-v1">
-                    <div class="h-bg"><img class="h-im1" src="h-hero.jpg" alt=""><img class="h-im2" src="h-draw.jpg" alt=""></div>
-                    <div class="h-ch h-ch1"><p class="h-eye">تصميم واستشارات معمارية</p><h1>حسين<br>بن عفيف</h1><p>عمارة حديثة بخطوط هادئة وكتل واضحة، في جدّة ومكة والرياض.</p></div>
-                    <div class="h-ch h-ch2 h-glass"><span class="h-num">02</span><p class="h-eye">مشروع مختار · الرياض</p><h2>فيلا الرياض</h2><p>أرض مساحتها ٥٥٠ م²، بكتل بيضاء نقية تتقاطع مع خطوط الزجاج الداكن.</p></div>
-                    <div class="h-ch h-ch3 h-glass"><span class="h-num">06</span><p class="h-eye">الرسم المعماري</p><h2>كل شي يبدأ بخط</h2><p>نفس المبنى كما يُرسم على الورق قبل أن يُبنى.</p><span class="h-btn" data-go="h-see">شوف المشاريع ←</span></div>
-                    <div class="h-hud h-glass"><em><s class="h-n1"><b>01</b>/06</s><s class="h-n2"><b>02</b>/06</s><s class="h-n3"><b>06</b>/06</s></em><i></i><span>فيلا الرياض</span></div>
-                  </div>
-                  <div class="h-view h-v2">
-                    <div class="h-head"><div><p class="h-eye">أعمال مختارة</p><h2>١٤ مشروعاً في جدّة والرياض</h2></div><small>كل الأعمال على إنستغرام ←</small></div>
-                    <div class="h-fil"><span class="h-fa">الكل<small>١٤</small></span><span class="h-fv" data-go="h-villa">فلل<small>٧</small></span><span>عمائر سكنية<small>٣</small></span><span>تجاري وفندقي<small>٣</small></span><span>شاليهات<small>١</small></span></div>
-                    <div class="h-grid">
-                      <div class="h-pl g-a"><img src="h-p01.jpg" alt=""><div><b>عمارة سكنية</b><small>جدّة</small></div></div>
-                      <div class="h-pl g-a g-v"><img src="h-p02.jpg" alt=""><div><b>فيلا سكنية</b><small>أبحر، جدّة</small></div></div>
-                      <div class="h-pl g-a g-v" data-go="h-plate"><img src="h-hero.jpg" alt=""><div><b>فيلا سكنية</b><small>الرياض</small></div></div>
-                      <div class="h-pl g-a"><img src="h-p04.jpg" alt=""><div><b>عمارة سكنية</b><small>جدّة</small></div></div>
-                      <div class="h-pl g-a g-v"><img src="h-p05.jpg" alt=""><div><b>فيلا سكنية</b><small>جدّة</small></div></div>
-                      <div class="h-pl g-a"><img src="h-p06.jpg" alt=""><div><b>مبنى مكاتب ومحلات</b><small>جدّة</small></div></div>
-                      <div class="h-pl g-v"><img src="h-p07.jpg" alt=""><div><b>فيلا سكنية</b><small>جدّة</small></div></div>
-                      <div class="h-pl g-v"><img src="h-p08.jpg" alt=""><div><b>فيلا سكنية</b><small>وادي حنيفة، الرياض</small></div></div>
-                      <div class="h-pl g-v"><img src="h-p10.jpg" alt=""><div><b>فيلا بفناء داخلي</b><small>أبحر، جدّة</small></div></div>
-                    </div>
-                  </div>
-                  <div class="h-view h-v3">
-                    <div class="h-lbt"><div><b>فيلا سكنية · الرياض</b><small><s class="h-c1">1 / 2</s><s class="h-c2">2 / 2</s></small></div><span class="h-x" data-go="h-x">✕</span></div>
-                    <div class="h-lbi"><img src="h-hero.jpg" alt=""><img class="h-l2" src="h-draw.jpg" alt=""></div>
-                    <span class="h-nx" data-go="h-next">←</span>
-                  </div>
-                </div>
-                <div class="h-ph" data-go="h-phone">
-                  <div class="h-mbody">
-                    <div class="h-mhero"><img src="h-hero.jpg" alt="">
-                      <div class="h-mtx h-ar"><p class="h-eye">تصميم واستشارات معمارية</p><h1>حسين<br>بن عفيف</h1><p>عمارة حديثة بخطوط هادئة وكتل واضحة، في جدّة ومكة والرياض.</p></div>
-                      <div class="h-mtx h-en"><p class="h-eye">Architectural design &amp; consulting</p><h1>Hussain<br>BinAfif</h1><p>Modern architecture of calm lines and clear volumes, in Jeddah, Makkah and Riyadh.</p></div>
-                    </div>
-                    <div class="h-mab">
-                      <div class="h-ar"><p class="h-eye">عنّي</p><h2>أنا حسين بن عفيف، مهندس معماري</h2>
-                        <div class="h-stats"><div class="h-glass"><strong>10+</strong><span>سنوات خبرة</span></div><div class="h-glass"><strong>M.Arch</strong><span>ماجستير عمارة، جامعة ميامي ٢٠١٨</span></div><div class="h-glass"><strong>SCE · AIA</strong><span>عضو الهيئة السعودية للمهندسين والمعهد الأمريكي للمعماريين</span></div></div></div>
-                      <div class="h-en"><p class="h-eye">About</p><h2>I’m Hussain BinAfif, an architect</h2>
-                        <div class="h-stats"><div class="h-glass"><strong>10+</strong><span>Years of experience</span></div><div class="h-glass"><strong>M.Arch</strong><span>Master of Architecture, University of Miami, 2018</span></div><div class="h-glass"><strong>SCE · AIA</strong><span>Member of the Saudi Council of Engineers and the American Institute of Architects</span></div></div></div>
-                    </div>
-                  </div>
-                  <div class="h-mhdr h-glass"><img src="h-logo.png" alt=""><div><b data-go="h-en"><i class="h-ar" style="font-style:normal">EN</i><i class="h-en" style="font-style:normal">ع</i></b><span>راسلني</span></div></div>
-                </div>
-                <span class="cur" aria-hidden="true"><svg viewBox="0 0 24 24" width="34" height="34"><path d="M5 3l14 8-6 1.5L10 19z" fill="#111" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
-              </div>
+            <div class="stage vstage" aria-hidden="true">
+              <video class="demo" src="hussain-demo.mp4" poster="hussain-poster.jpg" preload="metadata" muted playsinline loop></video>
             </div>
           </a>
           <div class="info">
             <div class="meta"><h3>حسين بن عفيف للتصميم</h3><span class="muted small">موقع بورتفوليو</span></div>
             <p class="muted">موقع لمهندس معماري: جولة ثلاثية الأبعاد في فيلا الرياض تتحرك مع السكرول، و١٤ مشروعاً بفلاتر ومعرض صور، ونسخة عربية وإنجليزية.</p>
             <div class="chips"><span class="chip">Three.js</span><span class="chip">HTML · CSS · JS</span><span class="chip">عربي / English</span></div>
+            <a class="more" href="https://hussain-binafif.onrender.com/" target="_blank" rel="noopener">زور الموقع ←</a>
           </div>
         </article>
 
@@ -1027,6 +900,7 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
   let R = 600, pitch = 380, step = 34, active = -1;
   const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 
+  if (reduce) document.querySelectorAll('video.demo').forEach((v) => { v.controls = true; });
   if (!reduce) {
     sec.classList.add('on');
     prog.innerHTML = cards.map(() => '<i></i>').join('');
@@ -1072,6 +946,13 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
     lead.style.opacity = 1 - clamp((t + 0.6) * 1.4, 0, 0.9);
     // الوصف تحت البطاقة اللي في الواجهة
     const ai = Math.round(clamp(t, 0, n - 1));
+    cards.forEach((c, i) => {
+      const v = c.querySelector('video.demo');
+      if (!v) return;
+      const on = Math.abs(t - i) < 0.45 && !document.hidden;
+      if (on && v.paused) v.play().catch(() => {});
+      else if (!on && !v.paused) v.pause();
+    });
     if (ai !== active) {
       active = ai;
       cap.innerHTML = cards[ai].querySelector('.info').innerHTML;
@@ -1132,7 +1013,7 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
       [20000, (a) => a.hide()],
     ], 21000);
 
-    const duo = document.querySelector('.duo:not(.qd):not(.hd)');
+    const duo = document.querySelector('.duo:not(.qd)');
     if (duo) director(duo, [
       [0, (a) => { a.set('s', '1'); a.set('c', 'drinks'); a.set('o', 'new'); a.set('b', 'none'); a.cls('added', false); a.hide(); }],
       [1700, (a) => a.go('signin')], [2400, (a) => a.tap()],
@@ -1169,23 +1050,6 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
       [21600, (a) => a.hide()],
     ], 25000);
 
-    // موقع حسين: جولة الفيلا، المشاريع والفلاتر، معرض الصور، والنسخة الإنجليزية على الجوال
-    const hd = document.querySelector('.hd');
-    if (hd) director(hd, [
-      [0, (a) => { a.set('v', 'hero'); a.set('c', '1'); a.set('f', 'all'); a.set('l', '1'); a.set('lang', 'ar'); a.set('m', '0'); a.hide(); }],
-      [900, (a) => a.go('h-tour')], [1900, (a) => a.set('c', '2')],
-      [3700, (a) => a.set('c', '3')],
-      [5000, (a) => a.go('h-see')], [5800, (a) => { a.tap(); a.set('v', 'proj'); }],
-      [6900, (a) => a.go('h-villa')], [7700, (a) => { a.tap(); a.set('f', 'villa'); }],
-      [8800, (a) => a.go('h-plate')], [9600, (a) => { a.tap(); a.set('v', 'lb'); a.set('l', '1'); }],
-      [10800, (a) => a.go('h-next')], [11600, (a) => { a.tap(); a.set('l', '2'); }],
-      [13000, (a) => a.go('h-x')], [13800, (a) => { a.tap(); a.set('v', 'proj'); }],
-      [15000, (a) => a.go('h-en')], [15800, (a) => { a.tap(); a.set('lang', 'en'); }],
-      [17200, (a) => a.go('h-phone')], [17800, (a) => a.set('m', '1')],
-      [20200, (a) => a.set('m', '0')],
-      [21200, (a) => a.go('h-en')], [22000, (a) => { a.tap(); a.set('lang', 'ar'); }],
-      [22600, (a) => a.hide()],
-    ], 25000);
   }
 
   let ticking = false;
