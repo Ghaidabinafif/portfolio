@@ -507,6 +507,7 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
 .ring-sec.on .ring{position:absolute;inset:0;display:block;overflow:visible;padding:0;transform-style:preserve-3d}
 .ring-sec.on .ring .dw{position:absolute;left:50%;top:44%;width:var(--dw);height:var(--dh);margin:calc(var(--dh) / -2) 0 0 calc(var(--dw) / -2);display:flex;flex-direction:column;backface-visibility:hidden;will-change:transform,opacity}
 .ring-sec.on .ring .dw{overflow:hidden}
+.ring-sec.on .ring .dw[data-shape=sq]{width:var(--dh);margin-left:calc(var(--dh) / -2)}
 .ring-sec.on .ring .dw::before{content:"";position:absolute;inset:-20px;background:var(--bg) center/cover;filter:blur(22px) brightness(.55);transform:scale(1.1)}
 .ring-sec.on .ring .dw img{position:relative;flex:1;min-height:0;height:100%;object-fit:contain;object-position:center;border-radius:12px}
 .ring-sec.on .ring .dw-info{display:none}
@@ -831,12 +832,12 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
     <div class="frame">
       <h2 class="lead-h"><span class="l1">أفكـــار.</span><span class="l2">مصمّـــمة</span></h2>
       <div class="ring" id="ring">
-        <button class="dw tall" type="button" data-t="تحديات دال" data-imgs="d-dal-1.jpg,d-dal-2.jpg,d-dal-3.jpg,d-dal-4.jpg,d-dal-5.jpg,d-dal-6.jpg,d-dal-7.jpg"><img src="d-dal-1.jpg" alt="تصميم تحدي تصنيف الأشمغة" loading="lazy"><span class="dw-info"><em>حملات سوشال ميديا</em><b>تحديات دال</b><small>٧ تصاميم · عرض ←</small></span></button>
-        <button class="dw wide" type="button" data-t="مجلس البيانات" data-imgs="d-majlis-1.jpg,d-majlis-2.jpg,d-majlis-3.jpg,d-majlis-4.jpg"><img src="d-majlis-4.jpg" alt="تصميم مجلس البيانات على شاشة الفعالية" loading="lazy"><span class="dw-info"><em>سوشال ميديا وفعالية</em><b>مجلس البيانات</b><small>٤ تصاميم · عرض ←</small></span></button>
-        <button class="dw" type="button" data-t="سلّم تك" data-imgs="d-sallam-1.jpg,d-sallam-2.jpg"><img src="d-sallam-1.jpg" alt="تصميم إطلاق سلّم تك" loading="lazy"><span class="dw-info"><em>إطلاق منتج</em><b>سلّم تك</b><small>تصميمان · عرض ←</small></span></button>
-        <button class="dw" type="button" data-t="شعارات" data-imgs="d-brand-1.jpg,d-logos-1.jpg,d-logos-2.jpg,d-logos-3.jpg"><img src="d-brand-1.jpg" alt="شعار Seeder" loading="lazy"><span class="dw-info"><em>Seeder · برافيرا · ترميم · Pawn &amp; Pixel</em><b>شعارات</b><small>٤ شعارات · عرض ←</small></span></button>
-        <button class="dw tall" type="button" data-t="فعاليات On-ground" data-imgs="d-ground-5.jpg,d-ground-1.jpg,d-ground-2.jpg,d-ground-3.jpg,d-ground-4.jpg,d-ground-6.jpg,d-ground-7.jpg,d-ground-8.jpg,d-ground-9.jpg"><img src="d-ground-5.jpg" alt="خلفية منحنية لمؤتمر الابتكار وريادة الأعمال" loading="lazy"><span class="dw-info"><em>On-ground</em><b>تصاميم الفعاليات</b><small>٩ صور · عرض ←</small></span></button>
-        <button class="dw big" type="button" data-t="هويات بصرية" data-imgs="d-brand-2.jpg,d-brand-1.jpg"><img src="d-brand-2.jpg" alt="هوية Art Zone البصرية" loading="lazy"><span class="dw-info"><em>هويات بصرية</em><b>Art Zone و Seeder</b><small>هويتان · عرض ←</small></span></button>
+        <button data-shape="pt" class="dw tall" type="button" data-t="تحديات دال" data-imgs="d-dal-1.jpg,d-dal-2.jpg,d-dal-3.jpg,d-dal-4.jpg,d-dal-5.jpg,d-dal-6.jpg,d-dal-7.jpg"><img src="d-dal-1.jpg" alt="تصميم تحدي تصنيف الأشمغة" loading="lazy"><span class="dw-info"><em>حملات سوشال ميديا</em><b>تحديات دال</b><small>٧ تصاميم · عرض ←</small></span></button>
+        <button data-shape="sq" class="dw wide" type="button" data-t="مجلس البيانات" data-imgs="d-majlis-1.jpg,d-majlis-2.jpg,d-majlis-3.jpg,d-majlis-4.jpg"><img src="d-majlis-1.jpg" alt="تصميم مجلس البيانات على شاشة الفعالية" loading="lazy"><span class="dw-info"><em>سوشال ميديا وفعالية</em><b>مجلس البيانات</b><small>٤ تصاميم · عرض ←</small></span></button>
+        <button data-shape="sq" class="dw" type="button" data-t="سلّم تك" data-imgs="d-sallam-1.jpg,d-sallam-2.jpg"><img src="d-sallam-1.jpg" alt="تصميم إطلاق سلّم تك" loading="lazy"><span class="dw-info"><em>إطلاق منتج</em><b>سلّم تك</b><small>تصميمان · عرض ←</small></span></button>
+        <button data-shape="sq" class="dw" type="button" data-t="شعارات" data-imgs="d-brand-1.jpg,d-logos-1.jpg,d-logos-2.jpg,d-logos-3.jpg"><img src="d-logos-2.jpg" alt="شعار Seeder" loading="lazy"><span class="dw-info"><em>Seeder · برافيرا · ترميم · Pawn &amp; Pixel</em><b>شعارات</b><small>٤ شعارات · عرض ←</small></span></button>
+        <button data-shape="pt" class="dw tall" type="button" data-t="فعاليات On-ground" data-imgs="d-ground-5.jpg,d-ground-1.jpg,d-ground-2.jpg,d-ground-3.jpg,d-ground-4.jpg,d-ground-6.jpg,d-ground-7.jpg,d-ground-8.jpg,d-ground-9.jpg"><img src="d-ground-8.jpg" alt="خلفية منحنية لمؤتمر الابتكار وريادة الأعمال" loading="lazy"><span class="dw-info"><em>On-ground</em><b>تصاميم الفعاليات</b><small>٩ صور · عرض ←</small></span></button>
+        <button data-shape="sq" class="dw big" type="button" data-t="هويات بصرية" data-imgs="d-brand-2.jpg,d-brand-1.jpg"><img src="d-brand-2.jpg" alt="هوية Art Zone البصرية" loading="lazy"><span class="dw-info"><em>هويات بصرية</em><b>Art Zone و Seeder</b><small>هويتان · عرض ←</small></span></button>
       </div>
       <div class="cap dcap" id="dcap" aria-live="polite"></div>
     </div>
@@ -1076,7 +1077,7 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
   dws.forEach((c) => { const im = c.querySelector('img'); if (im) c.style.setProperty('--bg', `url("${im.getAttribute('src')}")`); });
   const dcap = document.getElementById('dcap');
   const dl1 = dsec && dsec.querySelector('.l1'), dl2 = dsec && dsec.querySelector('.l2'), dlead = dsec && dsec.querySelector('.lead-h');
-  let dR = 600, dStep = 30, dActive = -1;
+  let dR = 600, dStep = 30, dActive = -1, dAng = [];
   const dlayout = () => {
     if (!dsec) return;
     const on = !reduce && innerWidth >= 700;
@@ -1085,8 +1086,12 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
     const w = Math.min(330, innerWidth * 0.26, innerHeight * 0.4);
     dsec.style.setProperty('--dw', w + 'px');
     dsec.style.setProperty('--dh', w * 1.28 + 'px');
-    dStep = 34;
-    dR = w * 1.75;
+    const hgt = w * 1.28, gap = 22;
+    dR = hgt * 1.5;
+    const ws = dws.map((c) => (c.dataset.shape === 'sq' ? hgt : w));
+    dAng = []; let a = 0;
+    ws.forEach((cw, i) => { if (i) a += ((ws[i - 1] / 2 + gap + cw / 2) / dR) * 57.2958; dAng.push(a); });
+    dStep = dAng.length > 1 ? dAng[dAng.length - 1] / (dAng.length - 1) : 34;
   };
   const dframe = () => {
     if (!dsec || !dsec.classList.contains('on')) return;
@@ -1094,9 +1099,11 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
     const r = dsec.getBoundingClientRect();
     const p = clamp(-r.top / (r.height - innerHeight), 0, 1);
     const t = -1 + p * (n2 + 1);
+    const i0 = clamp(Math.floor(t), 0, n2 - 1), i1 = clamp(i0 + 1, 0, n2 - 1);
+    const cur = dAng[i0] + (dAng[i1] - dAng[i0]) * clamp(t - i0, -1.5, 1.5) + (t < 0 ? t * dStep : 0) + (t > n2 - 1 ? (t - n2 + 1) * dStep : 0);
     dws.forEach((c, i) => {
       const d = i - t, far = Math.abs(d);
-      c.style.transform = `translateZ(${-dR}px) rotateY(${d * dStep}deg) translateZ(${dR}px)`;
+      c.style.transform = `translateZ(${-dR}px) rotateY(${dAng[i] - cur}deg) translateZ(${dR}px)`;
       c.style.opacity = far > 2.6 ? 0 : clamp(1.15 - far * 0.34, 0, 1);
       c.style.zIndex = String(100 - Math.round(far * 10));
       c.style.pointerEvents = far < 0.45 ? 'auto' : 'none';
