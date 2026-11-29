@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>غيداء بن عفيف</title>
-<meta name="description" content="غيداء بن عفيف — أترجم الأفكار لتصاميم ومنتجات رقمية تليق بها، بين التصميم والبرمجة والتسويق.">
+<meta name="description" content="غيداء بن عفيف — أترجم الأفكار لتصاميم ومنتجات رقمية تليق بها، بين التصميم والبرمجة.">
 <meta property="og:title" content="غيداء بن عفيف — أترجم الأفكار">
 <meta property="og:description" content="أترجم الأفكار لتصاميم ومنتجات تليق بها.">
 <meta property="og:image" content="/og.jpg">
@@ -518,6 +518,41 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
 .work.on .lead-h span{display:inline-block}.work.on .lead-h .l1{margin-inline-end:.28em}
 .work.on .card{top:50%}
 .ring-sec.on .ring .dw{top:50%}
+/* الخدمات: قائمة تفاعلية ومعاينة */
+.sx{margin-top:clamp(48px,6vw,84px)}
+.sx-head{display:flex;justify-content:space-between;align-items:end;gap:18px;flex-wrap:wrap;margin-bottom:26px}
+.sx-head h3{font-size:clamp(30px,4vw,52px);line-height:1.15;margin:0}
+.sx-tabs{position:relative;display:flex;padding:5px;border-radius:99px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.05)}
+.sx-tabs button{position:relative;z-index:1;border:0;background:none;color:var(--muted);font:inherit;font-weight:600;font-size:16px;padding:10px 24px;border-radius:99px;cursor:pointer;transition:color .3s}
+.sx-tabs button[aria-selected=true]{color:#0d0d0d}
+.sx-tabs i{position:absolute;top:5px;bottom:5px;left:5px;width:0;border-radius:99px;background:#f3f3f1;transition:left .45s cubic-bezier(.3,1.25,.5,1),width .45s cubic-bezier(.3,1.25,.5,1)}
+.sx-body{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(16px,2.2vw,28px)}
+.sx-list{list-style:none;margin:0;padding:0;display:grid;gap:10px;align-content:start}
+.sx-list li{display:none}
+.sx[data-tab=d] .sx-list li[data-tab=d],.sx[data-tab=c] .sx-list li[data-tab=c]{display:block;animation:popA .45s both}
+.sx-list li:nth-child(2){animation-delay:.05s}.sx-list li:nth-child(3){animation-delay:.1s}.sx-list li:nth-child(4){animation-delay:.15s}
+.sx-list button{position:relative;overflow:hidden;width:100%;display:flex;align-items:center;gap:16px;text-align:start;font:inherit;color:var(--ink);padding:20px 22px;border-radius:20px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.03);cursor:pointer;transition:background .3s,border-color .3s,transform .4s cubic-bezier(.2,.8,.2,1)}
+.sx-list button:hover{background:rgba(255,255,255,.07)}
+.sx-list button.on{background:linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,.04));border-color:rgba(255,255,255,.32);transform:translateX(-8px)}
+.sx-list button::after{content:"←";font-size:18px;opacity:0;transform:translateX(10px);transition:opacity .3s,transform .3s}
+.sx-list button.on::after{opacity:1;transform:none}
+.sx-n{font-size:14px;color:var(--muted);font-weight:600;min-width:1.6em}
+.sx-list b{flex:1;font-size:clamp(17px,1.5vw,20px);font-weight:600}
+.sx-bar{position:absolute;inset-inline:0;bottom:0;height:2px;background:#f3f3f1;transform:scaleX(0);transform-origin:right}
+.sx-list button.run .sx-bar{animation:sxbar 5s linear forwards}
+@keyframes sxbar{to{transform:scaleX(1)}}
+.sx-view{position:relative;border-radius:26px;overflow:hidden;border:1px solid rgba(255,255,255,.15);background:linear-gradient(180deg,rgba(255,255,255,.085),rgba(255,255,255,.03));display:grid;grid-template-rows:minmax(0,1fr) auto;min-height:clamp(400px,40vw,540px);transform:perspective(1200px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .5s cubic-bezier(.2,.8,.2,1);box-shadow:0 40px 80px -40px rgba(0,0,0,.9)}
+.sx-img{position:relative;overflow:hidden;min-height:240px;margin:10px 10px 0;border-radius:18px;background:#0b0b0b}
+.sx-img::before{content:"";position:absolute;inset:-30px;background:var(--sxbg) center/cover;filter:blur(26px) brightness(.5);transform:scale(1.1);transition:opacity .5s}
+.sx-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;transition:opacity .7s,transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.sx-img img.out{opacity:0;transform:scale(1.07)}
+.sx-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.55));pointer-events:none}
+.sx-txt{padding:20px 24px 24px;display:grid;gap:10px;justify-items:start}
+.sx-txt h4{margin:0;font-size:clamp(21px,2vw,26px);font-weight:600}
+.sx-txt p{margin:0;color:var(--muted);line-height:1.8;max-width:34em}
+.sx-k{font-size:13px;color:var(--muted)}
+.sx-txt.swap{animation:popA .45s both}
+@media (max-width:760px){.sx-body{grid-template-columns:minmax(0,1fr)}.sx-view{order:-1;min-height:0}.sx-img{aspect-ratio:16/10;min-height:0}.sx-list button.on{transform:none}}
 </style>
 </head>
 <body>
@@ -529,6 +564,7 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
     <nav class="nav" aria-label="القائمة">
       <a class="hide" href="#work">الأعمال</a>
       <a class="hide" href="#design">التصميم</a>
+      <a class="hide" href="#services">الخدمات</a>
       <a href="#about">نبذة</a>
       <a class="btn solid sm" href="#contact">تواصل</a>
     </nav>
@@ -542,7 +578,7 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
         <h1 class="one">أتـــرجم <span class="soft">الأفـــكار</span></h1>
         <div class="divider" aria-hidden="true"><span></span><i></i><span></span></div>
         <p class="tag">لتصاميم ومنتجات تليق بها.</p>
-        <p class="lead">خرّيجة نظم معلومات حاسوبية، أشتغل في المساحة التي يلتقي فيها الكود بالتصميم والتسويق، لأبني منتجات رقمية تُفهم من أول نظرة.</p>
+        <p class="lead">خرّيجة نظم معلومات حاسوبية، أعمل في المساحة التي يلتقي فيها الكود بالتصميم، لأبني منتجات رقمية تُفهم من أول نظرة.</p>
         <div class="cta">
           <a class="btn solid" href="#contact">تواصل معي</a>
           <a class="btn" href="#about">نبذة</a>
@@ -654,7 +690,7 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
           </a>
           <div class="info">
             <div class="meta"><h3>حسين بن عفيف للتصميم</h3><span class="muted small">موقع بورتفوليو</span></div>
-            <p class="muted">موقع لمهندس معماري: جولة ثلاثية الأبعاد في فيلا الرياض تتحرك مع السكرول، و١٤ مشروعاً بفلاتر ومعرض صور، ونسخة عربية وإنجليزية.</p>
+            <p class="muted">موقع لمهندس معماري فيه جولة ثلاثية الأبعاد لفيلا الرياض تتحرك مع السكرول، و١٤ مشروع بفلاتر ومعرض صور، ونسخة عربي وإنجليزي.</p>
             <div class="chips"><span class="chip">Three.js</span><span class="chip">HTML · CSS · JS</span><span class="chip">عربي / English</span></div>
             <a class="more" href="https://hussain-binafif.onrender.com/" target="_blank" rel="noopener">زور الموقع ←</a>
           </div>
@@ -855,35 +891,41 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
       <div class="about">
         <h2>عن غيـــداء</h2>
         <div class="about-txt">
-          <p style="font-size:clamp(19px,1.7vw,22px);line-height:1.8">بدأت من البرمجة، ثم شدّني التصميم والتسويق حتى صاروا جزءًا من كل مشروع أشتغل عليه. أحب المشاريع التي فيها مستخدم حقيقي ومشكلة حقيقية: نظام لمقاضي البيت، تطبيق طلبات لمقهى، أو هوية لمهرجان فني.</p>
-          <p class="muted">أبدأ بفهم الناس، وأنتهي بمنتج يشتغل ويُفهم. وهذا الموقع نفسه صمّمته وبرمجته بيدي.</p>
-          <div class="links"><a class="btn sm" href="#kit">تخطَّ إلى المهارات</a></div>
+          <p style="font-size:clamp(19px,1.7vw,22px);line-height:1.8">بدأت من البرمجة، وبعدها حبيت التصميم لين صار جزء من كل مشروع أشتغل عليه. أحب المشاريع اللي فيها مستخدم حقيقي ومشكلة حقيقية: تطبيق لطلب مقاضي البيت، تطبيق طلبات لمقهى، أو هوية لمهرجان فني.</p>
+          <p class="muted">أبدأ بفهم الناس، وأخلص بمنتج يشتغل وينفهم. وحتى هذا الموقع صممته وبرمجته بنفسي.</p>
         </div>
       </div>
-      <dl class="facts">
-        <div><dt>التخصص</dt><dd>نظم معلومات حاسوبية</dd></div>
-        <div><dt>أجمع بين</dt><dd>البرمجة، التصميم، التسويق</dd></div>
-        <div><dt>أحب أن أبني</dt><dd>منتجات عربية أولًا</dd></div>
-      </dl>
-      <div id="kit" class="kit">
-        <div class="grp"><span class="num">٠١</span><h3 style="font-size:22px">التصميم</h3>
-          <ul><li>الهويات البصرية والشعارات</li><li>الواجهات وتجربة المستخدم</li><li>البوسترات والمطبوعات</li><li>التصميم العربي أولًا</li></ul></div>
-        <div class="grp"><span class="num">٠٢</span><h3 style="font-size:22px">البرمجة والبناء</h3>
-          <ul><li>تطبيقات الويب والجوال</li><li>قواعد البيانات</li><li>ربط الذكاء الاصطناعي</li></ul>
-          <div class="chips"><span class="chip">Next.js</span><span class="chip">React</span><span class="chip">Supabase</span><span class="chip">Vercel</span><span class="chip">GitHub</span></div></div>
-        <div class="grp"><span class="num">٠٣</span><h3 style="font-size:22px">التسويق والبيانات</h3>
-          <ul><li>تحليل البيانات</li><li>إدارة حسابات التواصل الاجتماعي</li><li>كتابة المحتوى التسويقي</li></ul></div>
-      </div>
+      <div id="services" class="sx" data-tab="d">
+        <div class="sx-head"><h3>وش أقدر <span class="soft">أسوي لك؟</span></h3>
+          <div class="sx-tabs" role="tablist"><button type="button" role="tab" data-tab="d" aria-selected="true">التصميم</button><button type="button" role="tab" data-tab="c" aria-selected="false">البرمجة</button><i aria-hidden="true"></i></div>
+        </div>
+        <div class="sx-body">
+          <ol class="sx-list">
+            <li data-tab="d"><button type="button" data-img="d-brand-1-sq.jpg" data-href="#design" data-tags="شعار · ألوان وخطوط · دليل الهوية" data-desc="شعار وهوية كاملة بألوانها وخطوطها ودليل استخدامها، عشان علامتك تبان بنفس الشكل في كل مكان."><span class="sx-n">٠١</span><b>الهويات البصرية والشعارات</b><i class="sx-bar"></i></button></li>
+            <li data-tab="d"><button type="button" data-img="d-dal-1.jpg" data-href="#design" data-tags="بوستات · حملات · محتوى مرئي" data-desc="بوستات وحملات تشد العين من أول نظرة وتوصل فكرتك بسرعة، بهوية ثابتة في كل منشور."><span class="sx-n">٠٢</span><b>تصاميم السوشيال ميديا</b><i class="sx-bar"></i></button></li>
+            <li data-tab="d"><button type="button" data-img="d-ground-5-sq.jpg" data-href="#design" data-tags="خلفيات · بنرات · مطبوعات" data-desc="خلفيات وبنرات ومطبوعات للمؤتمرات والفعاليات، مجهزة بالمقاسات الصحيحة للطباعة."><span class="sx-n">٠٣</span><b>تصاميم الفعاليات والمطبوعات</b><i class="sx-bar"></i></button></li>
+            <li data-tab="d"><button type="button" data-img="svc-ux.jpg" data-href="#work" data-tags="شاشات التطبيقات · تجربة المستخدم" data-desc="أصمم شاشات التطبيق أو الموقع قبل البرمجة، بحيث يكون استخدامه سهل وواضح من أول مرة."><span class="sx-n">٠٤</span><b>واجهات وتجربة المستخدم</b><i class="sx-bar"></i></button></li>
+            <li data-tab="c"><button type="button" data-img="svc-app.jpg" data-href="#work" data-tags="React Native · Expo · Supabase" data-desc="تطبيق جوال كامل من الفكرة لين يكون جاهز للاستخدام: تسجيل دخول، طلبات، دفع، ومتابعة لحظية."><span class="sx-n">٠١</span><b>تطبيقات الجوال</b><i class="sx-bar"></i></button></li>
+            <li data-tab="c"><button type="button" data-img="hussain-poster.jpg" data-href="#work" data-tags="HTML · CSS · JS · Three.js" data-desc="مواقع سريعة وتفاعلية تشتغل على كل الأجهزة، من بورتفوليو شخصي لين موقع فيه جولة ثلاثية الأبعاد."><span class="sx-n">٠٢</span><b>مواقع ويب تفاعلية</b><i class="sx-bar"></i></button></li>
+            <li data-tab="c"><button type="button" data-img="svc-sys.jpg" data-href="#work" data-tags="قواعد بيانات · تقارير PDF · ذكاء اصطناعي" data-desc="أنظمة إدارة بقاعدة بيانات مرتبة وتقارير تطلع بضغطة زر، وأربط معها الذكاء الاصطناعي لما يحتاجه المشروع."><span class="sx-n">٠٣</span><b>أنظمة وقواعد بيانات</b><i class="sx-bar"></i></button></li>
+          </ol>
+          <div class="sx-view" aria-live="polite">
+            <div class="sx-img"><img alt="" src="d-brand-1-sq.jpg"><img alt="" src="d-brand-1-sq.jpg"></div>
+            <div class="sx-txt"><span class="sx-k"></span><h4></h4><p></p><div class="chips"></div><a class="more" href="#design">شوف الشغل ←</a></div>
+          </div>
+        </div>      </div>
     </div>
   </section>
 
   <section id="contact" class="band contact">
     <div class="wrap cgrid" style="grid-template-columns:minmax(0,1fr)">
       <div>
-        <h2>لنحوّل فكرتك<br>إلى منتـــج</h2>
-        <p class="soft" style="margin-top:16px;max-width:28em">تواصل معي وخلّنا نبدأ.</p>
+        <h2>عندك فكرة؟<br>خلّنا نحوّلها لمنتـــج</h2>
+        <p class="soft" style="margin-top:16px;max-width:28em">كلمني على الواتساب أو راسلني في السوشيال ميديا، وأرد عليك بأسرع وقت.</p>
         <div class="rows">
-          <a href="https://github.com/Ghaidabinafif"><span>GitHub</span><span>Ghaidabinafif@</span></a>
+          <a href="https://wa.me/9665303035797" target="_blank" rel="noopener"><span>واتساب</span><span dir="ltr">+966 530 303 5797</span></a>
+          <a href="https://www.instagram.com/gydaa23/" target="_blank" rel="noopener"><span>إنستقرام</span><span dir="ltr">@Gydaa23</span></a>
+          <a href="https://x.com/Gydaa23" target="_blank" rel="noopener"><span>إكس (تويتر)</span><span dir="ltr">@Gydaa23</span></a>
         </div>
       </div>
     </div>
@@ -893,10 +935,10 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
 <footer>
   <div class="wrap">
     <div class="fcols">
-      <div class="fbrand"><img class="logo" src="logo.png" alt="شعار غيداء"><p style="font-weight:600">غيداء بن عفيف</p><p class="muted small">أترجم الأفكار لتصاميم ومنتجات تليق بها، بين التصميم والبرمجة والتسويق.</p></div>
-      <div><h4>الصفحات</h4><ul><li><a href="#top">الرئيسية</a></li><li><a href="#work">الأعمال</a></li><li><a href="#design">التصميم</a></li><li><a href="#about">نبذة</a></li></ul></div>
-      <div><h4>التواصل</h4><ul><li><a href="#contact">راسلني</a></li><li><a href="https://github.com/Ghaidabinafif">GitHub</a></li></ul></div>
-      <div><h4>الموقع</h4><p>السعودية</p></div>
+      <div class="fbrand"><img class="logo" src="logo.png" alt="شعار غيداء"><p style="font-weight:600">غيداء بن عفيف</p><p class="muted small">أترجم الأفكار لتصاميم ومنتجات تليق بها، بين التصميم والبرمجة.</p></div>
+      <div><h4>الصفحات</h4><ul><li><a href="#top">الرئيسية</a></li><li><a href="#work">الأعمال</a></li><li><a href="#design">التصميم</a></li><li><a href="#about">نبذة</a></li><li><a href="#services">الخدمات</a></li></ul></div>
+      <div><h4>التواصل</h4><ul><li><a href="https://wa.me/9665303035797" target="_blank" rel="noopener">واتساب</a></li><li><a href="https://www.instagram.com/gydaa23/" target="_blank" rel="noopener">إنستقرام</a></li><li><a href="https://x.com/Gydaa23" target="_blank" rel="noopener">إكس</a></li></ul></div>
+      <div><h4>الموقع</h4><p>جدة، السعودية</p></div>
     </div>
     <div class="fbot"><span>© 2026 غيداء بن عفيف. جميع الحقوق محفوظة</span><a href="#top">للأعلى ↑</a></div>
   </div>
@@ -1123,6 +1165,53 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
   addEventListener('scroll', onScroll, { passive: true });
   addEventListener('resize', () => { layout(); frame(); dlayout(); dframe(); });
   layout(); frame(); dlayout(); dframe();
+
+
+  // الخدمات: تتبدل لحالها كل ٥ ثواني لين المستخدم يتفاعل
+  const sx = document.getElementById('services');
+  if (sx) {
+    const tabs = [...sx.querySelectorAll('.sx-tabs button')], ind = sx.querySelector('.sx-tabs i');
+    const items = [...sx.querySelectorAll('.sx-list button')];
+    const imgs = [...sx.querySelectorAll('.sx-img img')], txt = sx.querySelector('.sx-txt'), view = sx.querySelector('.sx-view');
+    const names = { d: 'التصميم', c: 'البرمجة' };
+    let front = 0, cur = null, auto = !reduce, timer = null, seen = false;
+    imgs[1].classList.add('out');
+    const setInd = () => { const b = tabs.find((t) => t.getAttribute('aria-selected') === 'true'); ind.style.left = b.offsetLeft + 'px'; ind.style.width = b.offsetWidth + 'px'; };
+    const visible = () => items.filter((b) => b.parentElement.dataset.tab === sx.dataset.tab);
+    const schedule = () => { clearTimeout(timer); if (auto && seen) timer = setTimeout(next, 5000); };
+    const show = (btn) => {
+      if (cur && cur !== btn) cur.classList.remove('on', 'run');
+      const same = cur === btn; cur = btn; btn.classList.add('on');
+      btn.classList.remove('run'); void btn.offsetWidth; if (auto && seen) btn.classList.add('run');
+      schedule();
+      if (same) return;
+      const nx = imgs[1 - front]; nx.src = btn.dataset.img; sx.querySelector('.sx-img').style.setProperty('--sxbg', 'url("' + btn.dataset.img + '")'); nx.classList.remove('out'); imgs[front].classList.add('out'); front = 1 - front;
+      txt.querySelector('.sx-k').textContent = btn.querySelector('.sx-n').textContent + ' · ' + names[btn.parentElement.dataset.tab];
+      txt.querySelector('h4').textContent = btn.querySelector('b').textContent;
+      txt.querySelector('p').textContent = btn.dataset.desc;
+      txt.querySelector('.chips').innerHTML = btn.dataset.tags.split(' · ').map((t) => '<span class="chip">' + t + '</span>').join('');
+      txt.querySelector('.more').setAttribute('href', btn.dataset.href);
+      txt.classList.remove('swap'); void txt.offsetWidth; txt.classList.add('swap');
+    };
+    const setTab = (t) => { sx.dataset.tab = t; tabs.forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === t))); setInd(); show(visible()[0]); };
+    function next() {
+      const v = visible(), i = v.indexOf(cur);
+      if (i < v.length - 1) show(v[i + 1]); else setTab(sx.dataset.tab === 'd' ? 'c' : 'd');
+    }
+    const stop = () => { auto = false; clearTimeout(timer); items.forEach((b) => b.classList.remove('run')); };
+    tabs.forEach((b) => b.addEventListener('click', () => { stop(); setTab(b.dataset.tab); }));
+    items.forEach((b) => {
+      b.addEventListener('click', () => { stop(); show(b); });
+      b.addEventListener('mouseenter', () => { if (matchMedia('(hover: hover)').matches) { stop(); show(b); } });
+    });
+    if (!reduce) {
+      view.addEventListener('pointermove', (e) => { const r = view.getBoundingClientRect(); view.style.setProperty('--ry', ((e.clientX - r.left) / r.width - 0.5) * 6 + 'deg'); view.style.setProperty('--rx', -((e.clientY - r.top) / r.height - 0.5) * 6 + 'deg'); });
+      view.addEventListener('pointerleave', () => { view.style.setProperty('--rx', '0deg'); view.style.setProperty('--ry', '0deg'); });
+    }
+    new IntersectionObserver(([e]) => { seen = e.isIntersecting; if (seen && auto && cur) { cur.classList.remove('run'); void cur.offsetWidth; cur.classList.add('run'); } schedule(); }, { threshold: 0.35 }).observe(sx);
+    addEventListener('resize', setInd);
+    setTab('d');
+  }
 
   // معرض أعمال التصميم
   const lb = document.getElementById('lb');
