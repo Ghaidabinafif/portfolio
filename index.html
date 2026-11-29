@@ -506,7 +506,9 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
 .ring-sec.on{height:calc(100vh + 260vh)}
 .ring-sec.on .ring{position:absolute;inset:0;display:block;overflow:visible;padding:0;transform-style:preserve-3d}
 .ring-sec.on .ring .dw{position:absolute;left:50%;top:44%;width:var(--dw);height:var(--dh);margin:calc(var(--dh) / -2) 0 0 calc(var(--dw) / -2);display:flex;flex-direction:column;backface-visibility:hidden;will-change:transform,opacity}
-.ring-sec.on .ring .dw img{flex:1;min-height:0;height:100%;object-fit:cover;object-position:top}
+.ring-sec.on .ring .dw{overflow:hidden}
+.ring-sec.on .ring .dw::before{content:"";position:absolute;inset:-20px;background:var(--bg) center/cover;filter:blur(22px) brightness(.55);transform:scale(1.1)}
+.ring-sec.on .ring .dw img{position:relative;flex:1;min-height:0;height:100%;object-fit:contain;object-position:center;border-radius:12px}
 .ring-sec.on .ring .dw-info{display:none}
 .dcap .dw-info{position:static;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 10px;padding:0}
 .dcap .dw-info b{flex-basis:100%;font-size:22px}
@@ -1071,6 +1073,7 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
   // أعمال التصميم: نفس فكرة الأسطوانة، بس أفقية وتلف من اليمين لليسار
   const dsec = document.getElementById('design');
   const dws = dsec ? [...dsec.querySelectorAll('.dw')] : [];
+  dws.forEach((c) => { const im = c.querySelector('img'); if (im) c.style.setProperty('--bg', `url("${im.getAttribute('src')}")`); });
   const dcap = document.getElementById('dcap');
   const dl1 = dsec && dsec.querySelector('.l1'), dl2 = dsec && dsec.querySelector('.l2'), dlead = dsec && dsec.querySelector('.lead-h');
   let dR = 600, dStep = 30, dActive = -1;
@@ -1078,7 +1081,7 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
     if (!dsec) return;
     const on = !reduce && innerWidth >= 700;
     dsec.classList.toggle('on', on);
-    if (!on) { dws.forEach((c) => { c.style.cssText = ''; }); if (dl1) { dl1.style.cssText = ''; dl2.style.cssText = ''; dlead.style.cssText = ''; } return; }
+    if (!on) { dws.forEach((c) => { ['transform','opacity','z-index','pointer-events','filter'].forEach((k) => c.style.removeProperty(k)); }); if (dl1) { dl1.style.cssText = ''; dl2.style.cssText = ''; dlead.style.cssText = ''; } return; }
     const w = Math.min(330, innerWidth * 0.26, innerHeight * 0.4);
     dsec.style.setProperty('--dw', w + 'px');
     dsec.style.setProperty('--dh', w * 1.28 + 'px');
