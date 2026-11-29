@@ -499,6 +499,22 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
 .dw-info{position:static;padding:14px 8px 6px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
 .dw-info b{font-size:19px;order:-1;flex-basis:100%}
 @media (max-width:760px){.bento{columns:1}}
+/* أعمال التصميم: أسطوانة أفقية من اليمين لليسار */
+.ring{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(5vw,18px) 72px;scrollbar-width:none}
+.ring::-webkit-scrollbar{display:none}
+.ring .dw,.ring .dw.tall,.ring .dw.wide,.ring .dw.big{flex:0 0 min(78vw,320px);margin:0;scroll-snap-align:center}
+.ring-sec.on{height:calc(100vh + 260vh)}
+.ring-sec.on .ring{position:absolute;inset:0;display:block;overflow:visible;padding:0;transform-style:preserve-3d}
+.ring-sec.on .ring .dw{position:absolute;left:50%;top:44%;width:var(--dw);height:var(--dh);margin:calc(var(--dh) / -2) 0 0 calc(var(--dw) / -2);display:flex;flex-direction:column;backface-visibility:hidden;will-change:transform,opacity}
+.ring-sec.on .ring .dw img{flex:1;min-height:0;height:100%;object-fit:cover;object-position:top}
+.ring-sec.on .ring .dw-info{display:none}
+.dcap .dw-info{position:static;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 10px;padding:0}
+.dcap .dw-info b{flex-basis:100%;font-size:22px}
+/* العنوان ثابت فوق كل قسم */
+.work.on .lead-h{inset:clamp(80px,10.5vh,108px) 0 auto;display:block;text-align:center;font-size:clamp(30px,4.2vw,58px);white-space:nowrap;z-index:200}
+.work.on .lead-h span{display:inline-block}.work.on .lead-h .l1{margin-inline-end:.28em}
+.work.on .card{top:50%}
+.ring-sec.on .ring .dw{top:50%}
 </style>
 </head>
 <body>
@@ -537,7 +553,7 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
 
   <section id="work" class="work">
     <div class="frame">
-      <h2 class="lead-h"><span class="l1">أعمـــال.</span><span class="l2">مختـــارة</span></h2>
+      <h2 class="lead-h"><span class="l1">أفكـــار.</span><span class="l2">مبرمـــجة</span></h2>
       <div class="coil" id="coil">
 
         <article class="card">
@@ -809,10 +825,10 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
     </div>
   </section>
 
-  <section id="design" class="band">
-    <div class="wrap">
-      <div class="head"><h2>أعمـــال التصميم</h2><p class="muted">حملات سوشال ميديا، وتصاميم فعاليات على أرض الواقع، وشعارات وهويات بصرية.</p></div>
-      <div class="bento">
+  <section id="design" class="work ring-sec" aria-label="أعمال التصميم">
+    <div class="frame">
+      <h2 class="lead-h"><span class="l1">أفكـــار.</span><span class="l2">مصمّـــمة</span></h2>
+      <div class="ring" id="ring">
         <button class="dw tall" type="button" data-t="تحديات دال" data-imgs="d-dal-1.jpg,d-dal-2.jpg,d-dal-3.jpg,d-dal-4.jpg,d-dal-5.jpg,d-dal-6.jpg,d-dal-7.jpg"><img src="d-dal-1.jpg" alt="تصميم تحدي تصنيف الأشمغة" loading="lazy"><span class="dw-info"><em>حملات سوشال ميديا</em><b>تحديات دال</b><small>٧ تصاميم · عرض ←</small></span></button>
         <button class="dw wide" type="button" data-t="مجلس البيانات" data-imgs="d-majlis-1.jpg,d-majlis-2.jpg,d-majlis-3.jpg,d-majlis-4.jpg"><img src="d-majlis-4.jpg" alt="تصميم مجلس البيانات على شاشة الفعالية" loading="lazy"><span class="dw-info"><em>سوشال ميديا وفعالية</em><b>مجلس البيانات</b><small>٤ تصاميم · عرض ←</small></span></button>
         <button class="dw" type="button" data-t="سلّم تك" data-imgs="d-sallam-1.jpg,d-sallam-2.jpg"><img src="d-sallam-1.jpg" alt="تصميم إطلاق سلّم تك" loading="lazy"><span class="dw-info"><em>إطلاق منتج</em><b>سلّم تك</b><small>تصميمان · عرض ←</small></span></button>
@@ -820,6 +836,7 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
         <button class="dw tall" type="button" data-t="فعاليات On-ground" data-imgs="d-ground-5.jpg,d-ground-1.jpg,d-ground-2.jpg,d-ground-3.jpg,d-ground-4.jpg,d-ground-6.jpg,d-ground-7.jpg,d-ground-8.jpg,d-ground-9.jpg"><img src="d-ground-5.jpg" alt="خلفية منحنية لمؤتمر الابتكار وريادة الأعمال" loading="lazy"><span class="dw-info"><em>On-ground</em><b>تصاميم الفعاليات</b><small>٩ صور · عرض ←</small></span></button>
         <button class="dw big" type="button" data-t="هويات بصرية" data-imgs="d-brand-2.jpg,d-brand-1.jpg"><img src="d-brand-2.jpg" alt="هوية Art Zone البصرية" loading="lazy"><span class="dw-info"><em>هويات بصرية</em><b>Art Zone و Seeder</b><small>هويتان · عرض ←</small></span></button>
       </div>
+      <div class="cap dcap" id="dcap" aria-live="polite"></div>
     </div>
   </section>
 
@@ -911,7 +928,7 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
   const layout = () => {
     const vw = innerWidth, vh = innerHeight;
     const phone = vw < 700;
-    const cw = phone ? vw * 0.84 : Math.min(680, vw * 0.5, vh * 0.8);
+    const cw = phone ? vw * 0.84 : Math.min(680, vw * 0.5, vh * 0.7);
     const ch = cw * 0.625;
     sec.style.setProperty('--cw', cw + 'px');
     sec.style.setProperty('--ch', ch + 'px');
@@ -943,7 +960,6 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
     l1.style.transform = `translateY(${(1 - rise) * 60}px)`;
     l1.style.opacity = rise;
     l2.style.clipPath = `inset(0 0 0 ${(1 - sweep) * 100}%)`;
-    lead.style.opacity = 1 - clamp((t + 0.6) * 1.4, 0, 0.9);
     // الوصف تحت البطاقة اللي في الواجهة
     const ai = Math.round(clamp(t, 0, n - 1));
     cards.forEach((c, i) => {
@@ -1052,11 +1068,51 @@ footer,.fbot{border-color:rgba(255,255,255,.1)}
 
   }
 
+  // أعمال التصميم: نفس فكرة الأسطوانة، بس أفقية وتلف من اليمين لليسار
+  const dsec = document.getElementById('design');
+  const dws = dsec ? [...dsec.querySelectorAll('.dw')] : [];
+  const dcap = document.getElementById('dcap');
+  const dl1 = dsec && dsec.querySelector('.l1'), dl2 = dsec && dsec.querySelector('.l2'), dlead = dsec && dsec.querySelector('.lead-h');
+  let dR = 600, dStep = 30, dActive = -1;
+  const dlayout = () => {
+    if (!dsec) return;
+    const on = !reduce && innerWidth >= 700;
+    dsec.classList.toggle('on', on);
+    if (!on) { dws.forEach((c) => { c.style.cssText = ''; }); if (dl1) { dl1.style.cssText = ''; dl2.style.cssText = ''; dlead.style.cssText = ''; } return; }
+    const w = Math.min(330, innerWidth * 0.26, innerHeight * 0.4);
+    dsec.style.setProperty('--dw', w + 'px');
+    dsec.style.setProperty('--dh', w * 1.28 + 'px');
+    dStep = 34;
+    dR = w * 1.75;
+  };
+  const dframe = () => {
+    if (!dsec || !dsec.classList.contains('on')) return;
+    const n2 = dws.length;
+    const r = dsec.getBoundingClientRect();
+    const p = clamp(-r.top / (r.height - innerHeight), 0, 1);
+    const t = -1 + p * (n2 + 1);
+    dws.forEach((c, i) => {
+      const d = i - t, far = Math.abs(d);
+      c.style.transform = `translateZ(${-dR}px) rotateY(${d * dStep}deg) translateZ(${dR}px)`;
+      c.style.opacity = far > 2.6 ? 0 : clamp(1.15 - far * 0.34, 0, 1);
+      c.style.zIndex = String(100 - Math.round(far * 10));
+      c.style.pointerEvents = far < 0.45 ? 'auto' : 'none';
+      c.style.filter = far > 0.6 ? `grayscale(1) brightness(${clamp(1.05 - far * 0.12, 0.6, 1)})` : 'none';
+    });
+    const rise = clamp((p + 0.02) * 6, 0, 1), sweep = clamp((p - 0.04) * 6, 0, 1);
+    dl1.style.transform = `translateY(${(1 - rise) * 60}px)`;
+    dl1.style.opacity = rise;
+    dl2.style.clipPath = `inset(0 0 0 ${(1 - sweep) * 100}%)`;
+    const ai = Math.round(clamp(t, 0, n2 - 1));
+    if (ai !== dActive) { dActive = ai; dcap.innerHTML = dws[ai].querySelector('.dw-info').outerHTML; }
+    dcap.style.opacity = clamp(1 - Math.abs(t - ai) * 3.2, 0, 1) * (t > -0.4 && t < n2 - 0.6 ? 1 : 0);
+  };
+
   let ticking = false;
-  const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(() => { ticking = false; frame(); }); } };
+  const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(() => { ticking = false; frame(); dframe(); }); } };
   addEventListener('scroll', onScroll, { passive: true });
-  addEventListener('resize', () => { layout(); frame(); });
-  layout(); frame();
+  addEventListener('resize', () => { layout(); frame(); dlayout(); dframe(); });
+  layout(); frame(); dlayout(); dframe();
 
   // معرض أعمال التصميم
   const lb = document.getElementById('lb');
